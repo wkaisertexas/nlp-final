@@ -52,3 +52,66 @@ Host !portal.cs.virginia.edu *.cs.virginia.edu
     ProxyJump portal.cs.virginia.edu
     PubkeyAuthentication yes
 ```
+
+## Inference API
+
+[Flask](https://flask.palletsprojects.com/en/stable/) will be used to create unauthenticated routes of HuggingFace models which is accessible using the following routes:
+
+- `/models`: Returns a list of supported models
+- `/entropy`: Enables the user to provide a large language model with a passage and a system prompt for analysis
+
+### `/models` 
+
+Fetching this route provides a list of models.
+
+*Response:*
+
+```json
+{
+  "models": [
+    "gpt-4o-mini",
+    "gpt-4.1",
+    "llama-3-70b",
+    "mistral-7b-instruct"
+  ]
+}
+```
+
+### `/entropy`
+
+Used to provide a large list of language models allowing the user to compute entropy per token with and without a system prompt.
+
+*Request:*
+
+```json
+{
+    "data": {
+        "model": "gpt-4.1",
+        "system_prompt": "My system prompt...",
+        "passage": "My text passage"
+    }
+}
+```
+
+*Response:*
+
+```json
+{
+    "cross_entropy": 1.001,
+    "system_prompt_cross_entropy": 0.001,
+    "entropies": [
+        {
+            "token_id": 126,
+            "token_str": "the",
+            "entropy": -1.27,
+            "system_prompt_entropy": -0.5,
+        },
+        {
+            "token_id": 126,
+            "token_str": "the",
+            "entropy": -1.27,
+            "system_prompt_entropy": -0.5,
+        }
+    ]
+}
+```
