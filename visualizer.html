@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cross-Entropy Visualizer</title>
+    <style>
+        :root {
+            --highlight-color: 239, 68, 68;
+            /* Red for high entropy */
+            --bg-color: #f8f9fa;
+            --text-color: #212529;
+            --dim-color: #adb5bd;
+            --panel-bg: #ffffff;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            /* Keep original left/right padding, increase bottom padding by 100px */
+            padding: 20px 20px 120px;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Input Section */
+        .input-section {
+            background: var(--panel-bg);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #495057;
+        }
+
+        input[type="text"],
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: rgb(59, 130, 246);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        button:hover:not(:disabled) {
+            background-color: rgb(37, 99, 235);
+        }
+
+        button:disabled {
+            background-color: #adb5bd;
+            cursor: not-allowed;
+        }
+
+        /* Results Section */
+        .results-section {
+            background: var(--panel-bg);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .results-section.visible {
+            display: block;
+        }
+
+        .entropy-comparison {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .entropy-card {
+            flex: 1;
+            min-width: 150px;
+            padding: 15px;
+            border-radius: 6px;
+            border: 2px solid #dee2e6;
+            background: #f8f9fa;
+        }
+
+        .entropy-card.selected {
+            border-color: rgb(59, 130, 246);
+            background: rgba(59, 130, 246, 0.05);
+        }
+
+        .entropy-card.best {
+            border-color: rgb(34, 197, 94);
+            background: rgba(34, 197, 94, 0.05);
+        }
+
+        .entropy-card h3 {
+            margin: 0 0 5px 0;
+            font-size: 0.85rem;
+            color: #6c757d;
+            font-weight: 600;
+        }
+
+        .entropy-card .value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #212529;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .entropy-card .label {
+            margin-top: 8px;
+            font-size: 0.8rem;
+            color: #6c757d;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .prompt-selector {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+
+        .prompt-selector label {
+            display: inline;
+            margin: 0;
+            margin-right: 10px;
+        }
+
+        select {
+            padding: 8px 12px;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            background: white;
+        }
+
+        /* Visualization Area */
+        #visualizer-container {
+            flex: 1;
+            background: var(--panel-bg);
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            /* increase vertical padding by ~50px (20px -> 70px) while keeping left/right padding the same */
+            padding: 70px 20px;
+            overflow-y: auto;
+            line-height: 1.8;
+            font-size: 1.2rem;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .token {
+            padding: 3px 1px;
+            border-radius: 2px;
+            transition: background-color 0.1s ease;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        /* Error display */
+        .error {
+            color: rgb(220, 38, 38);
+            background: rgba(220, 38, 38, 0.1);
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .error.visible {
+            display: block;
+        }
+
+        /* Loader */
+        #loader {
+            display: none;
+            color: #666;
+            font-style: italic;
+            margin-left: 10px;
+        }
+
+        .config-info {
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Cross-Entropy Visualizer</h1>
+
+    <div class="results-section" id="resultsSection">
+        <h2 style="margin-top: 0;">Results</h2>
+        <div class="entropy-comparison" id="entropyComparison"></div>
+    
+        <div class="prompt-selector">
+            <label for="promptSelect">View entropy for:</label>
+            <select id="promptSelect"></select>
+        </div>
+    
+        <div class="config-info" id="configInfo"></div>
+    </div>
+
+    <div id="visualizer-container">
+    </div>
+
+    <div class="input-section">
+        <div class="input-group">
+            <label for="apiUrl">API URL</label>
+            <input type="text" id="apiUrl" value="http://127.0.0.1:5000/chat" placeholder="http://127.0.0.1:5000/chat">
+        </div>
+
+        <div class="input-group">
+            <label for="model">Model</label>
+            <input type="text" id="model" value="Qwen/Qwen3-4B" placeholder="Qwen/Qwen3-4B">
+        </div>
+
+        <div class="input-group">
+            <label for="prompt">Prompt</label>
+            <input type="text" id="prompt" placeholder="e.g. What knife should I use to cut vegetables?" value="What knife should I use?">
+        </div>
+
+        <div class="input-group">
+            <label for="systemPrompts">System Prompts</label>
+            <textarea id="systemPrompts" placeholder="Enter line-separated system prompts.">You are a seamstress.
+You are a professional chef.
+You are a data engineer.</textarea>
+        </div>
+
+        <button id="analyzeBtn">Analyze Cross-Entropy</button>
+        <span id="loader">Loading...</span>
+        <div class="error" id="error"></div>
+    </div>
+
+    
+
+    <script>
+        // State
+        let apiData = null;
+        let systemPrompts = [];
+
+        // DOM Elements
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const loader = document.getElementById('loader');
+        const errorDiv = document.getElementById('error');
+        const resultsSection = document.getElementById('resultsSection');
+        const entropyComparison = document.getElementById('entropyComparison');
+        const promptSelect = document.getElementById('promptSelect');
+        const container = document.getElementById('visualizer-container');
+        const configInfo = document.getElementById('configInfo');
+
+        // Event Listeners
+        analyzeBtn.addEventListener('click', analyzeEntropy);
+        promptSelect.addEventListener('change', updateVisualization);
+
+        async function analyzeEntropy() {
+            const apiUrl = document.getElementById('apiUrl').value.trim();
+            const model = document.getElementById('model').value.trim();
+            const prompt = document.getElementById('prompt').value.trim();
+            const systemPromptsText = document.getElementById('systemPrompts').value.trim();
+
+            // Validation
+            if (!apiUrl || !model || !prompt) {
+                showError('Please fill in API URL, model, and prompt fields.');
+                return;
+            }
+
+            // Parse system prompts
+            systemPrompts = systemPromptsText
+                .split('\n')
+                .map(s => s.trim())
+                .filter(s => s.length > 0);
+
+            // Reset UI
+            hideError();
+            resultsSection.classList.remove('visible');
+            loader.style.display = 'inline';
+            analyzeBtn.disabled = true;
+            container.innerHTML = 'Analyzing...';
+
+            try {
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        model: model,
+                        prompt: prompt,
+                        system_prompts: systemPrompts
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error(`API Error: ${response.status} ${response.statusText}`);
+                }
+
+                apiData = await response.json();
+
+                // Validate response
+                if (!apiData.entropies || !apiData.cross_entropies) {
+                    throw new Error('Invalid API response format');
+                }
+
+                // Display results
+                displayResults();
+                resultsSection.classList.add('visible');
+
+            } catch (err) {
+                console.error(err);
+                showError(`Error: ${err.message}`);
+                container.innerHTML = 'Analysis failed. Please check the error message above.';
+            } finally {
+                loader.style.display = 'none';
+                analyzeBtn.disabled = false;
+            }
+        }
+
+        function displayResults() {
+            const { cross_entropies } = apiData;
+
+            // Find best (lowest) entropy
+            const minEntropy = Math.min(...cross_entropies);
+            const minIndex = cross_entropies.indexOf(minEntropy);
+
+            // Clear previous results
+            entropyComparison.innerHTML = '';
+            promptSelect.innerHTML = '';
+
+            // Create entropy cards
+            cross_entropies.forEach((entropy, index) => {
+                const card = document.createElement('div');
+                card.className = 'entropy-card';
+                if (index === minIndex) card.classList.add('best');
+
+                const h3 = document.createElement('h3');
+                if (index === 0) {
+                    h3.textContent = 'Base (No System Prompt)';
+                } else {
+                    h3.textContent = `System Prompt ${index}`;
+                }
+
+                const value = document.createElement('div');
+                value.className = 'value';
+                value.textContent = entropy.toFixed(4);
+
+                const label = document.createElement('div');
+                label.className = 'label';
+                if (index === 0) {
+                    label.textContent = '(baseline)';
+                } else {
+                    label.textContent = systemPrompts[index - 1] || '';
+                }
+
+                card.appendChild(h3);
+                card.appendChild(value);
+                card.appendChild(label);
+                card.style.cursor = 'pointer';
+                card.addEventListener('click', () => {
+                    promptSelect.value = index;
+                    updateVisualization();
+                });
+
+                entropyComparison.appendChild(card);
+
+                // Add to dropdown
+                const option = document.createElement('option');
+                option.value = index;
+                if (index === 0) {
+                    option.textContent = 'Base (No System Prompt)';
+                } else {
+                    option.textContent = `System Prompt ${index}: ${systemPrompts[index - 1]}`;
+                }
+                promptSelect.appendChild(option);
+            });
+
+            // Default to best performing
+            promptSelect.value = minIndex;
+            updateVisualization();
+        }
+
+        function updateVisualization() {
+            if (!apiData) return;
+
+            const selectedIndex = parseInt(promptSelect.value);
+            const { entropies, cross_entropies } = apiData;
+
+            // Update card highlights
+            const cards = entropyComparison.querySelectorAll('.entropy-card');
+            cards.forEach((card, index) => {
+                if (index === selectedIndex) {
+                    card.classList.add('selected');
+                } else {
+                    card.classList.remove('selected');
+                }
+            });
+
+            // Find max entropy across all tokens for this scenario to normalize colors
+            let maxEntropy = 0;
+            entropies.forEach(tokenData => {
+                const entropy = tokenData.entropies[selectedIndex];
+                if (entropy > maxEntropy) maxEntropy = entropy;
+            });
+
+            // Avoid divide by zero
+            if (maxEntropy === 0) maxEntropy = 1;
+
+            // Update config info
+            if (selectedIndex === 0) {
+                configInfo.textContent = `Showing token entropies for: Base (No System Prompt) | Average Cross-Entropy: ${cross_entropies[selectedIndex].toFixed(4)}`;
+            } else {
+                configInfo.textContent = `Showing token entropies for: "${systemPrompts[selectedIndex - 1]}" | Average Cross-Entropy: ${cross_entropies[selectedIndex].toFixed(4)}`;
+            }
+
+            // Render tokens
+            const fragment = document.createDocumentFragment();
+
+            const span = document.createElement('span');
+            console.log('apiData.prefix:', apiData.prefix);
+            span.textContent = apiData.prefix;
+            span.className = 'token';
+            fragment.appendChild(span);
+
+            entropies.forEach(tokenData => {
+                const { token_str, entropies: tokenEntropies } = tokenData;
+                const entropy = tokenEntropies[selectedIndex];
+
+                const span = document.createElement('span');
+                span.textContent = token_str;
+                span.className = 'token';
+
+                // Normalize entropy to 0-1 range
+                const normalized = entropy / maxEntropy;
+
+                // Apply red color with higher opacity for higher entropy
+                // Min opacity 0.05 for visibility
+                const opacity = Math.max(0.05, normalized);
+                span.style.backgroundColor = `rgba(var(--highlight-color), ${opacity})`;
+
+                // Tooltip
+                let tooltip = `Token: "${token_str}"\n`;
+                tooltip += `Entropy: ${entropy.toFixed(4)}\n\n`;
+                tooltip += 'All scenarios:\n';
+                tokenEntropies.forEach((e, i) => {
+                    if (i === 0) {
+                        tooltip += `  Base: ${e.toFixed(4)}\n`;
+                    } else {
+                        tooltip += `  SP${i}: ${e.toFixed(4)}\n`;
+                    }
+                });
+
+                span.title = tooltip;
+
+                fragment.appendChild(span);
+            });
+
+            container.innerHTML = '';
+            container.appendChild(fragment);
+        }
+
+        function showError(message) {
+            errorDiv.textContent = message;
+            errorDiv.classList.add('visible');
+        }
+
+        function hideError() {
+            errorDiv.classList.remove('visible');
+        }
+    </script>
+</body>
+
+</html>
