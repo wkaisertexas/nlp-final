@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2509.14852v1",
+  "category": "cs.IT",
+  "models": {
+    "microsoft/phi-2": {
+      "base_entropy": 3.349609375,
+      "description_entropy": 3.2265625,
+      "description_used": "Information Theory"
+    },
+    "Qwen/Qwen3-4B": {
+      "base_entropy": 3.171875,
+      "description_entropy": 3.171875,
+      "description_used": "Information Theory"
+    }
+  }
+}

@@ -63,6 +63,9 @@ class Model:
         )
         tokenizer = AutoTokenizer.from_pretrained(name, trust_remote_code=True)
 
+        if torch.cuda.is_available():
+            model = model.to("cuda")
+
         ret_model = Model(
             name=name,
             model=model,
@@ -85,6 +88,7 @@ def make_chat_response(chat_input: ChatInput) -> ChatResponse:
 
     tokenizer = model_wrapper.tokenizer
     model = model_wrapper.model
+    device = model.device
 
     def get_token_losses(input_ids):
         with torch.no_grad():
@@ -102,7 +106,7 @@ def make_chat_response(chat_input: ChatInput) -> ChatResponse:
         )
         return loss_per_token, labels.flatten()
 
-    prompt_ids = tokenizer.encode(chat_input.prompt, return_tensors="pt")
+    prompt_ids = tokenizer.encode(chat_input.prompt, return_tensors="pt").to(device)
     # The first token is not included in the per-token cross-entropy because of label shifting
     # (we predict the next token). Capture that first token's string to return as `prefix`.
     prefix_token = ""
@@ -118,7 +122,7 @@ def make_chat_response(chat_input: ChatInput) -> ChatResponse:
 
     # Calculate losses for each system prompt
     for system_prompt in chat_input.system_prompts:
-        sys_ids = tokenizer.encode(system_prompt, return_tensors="pt")
+        sys_ids = tokenizer.encode(system_prompt, return_tensors="pt").to(device)
         combined_ids = torch.cat([sys_ids, prompt_ids], dim=1)
         full_losses, _ = get_token_losses(combined_ids)
 

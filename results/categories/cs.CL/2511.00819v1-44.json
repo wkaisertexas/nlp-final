@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2511.00819v1",
+  "category": "cs.CL",
+  "models": {
+    "microsoft/phi-2": {
+      "base_entropy": 3.1328125,
+      "description_entropy": 3.138671875,
+      "description_used": "Computation and Language"
+    },
+    "Qwen/Qwen3-4B": {
+      "base_entropy": 2.75,
+      "description_entropy": 2.75,
+      "description_used": "Computation and Language"
+    }
+  }
+}

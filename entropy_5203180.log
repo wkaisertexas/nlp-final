@@ -1,0 +1,15 @@
+Starting entropy computation on lotus
+Allocated GPUs: 0,1,2,3
+Found 4 GPUs. Using multiprocessing.
+Processing model: microsoft/phi-2
+Process on GPU 1 started with 63 tasks.
+Process on GPU 0 started with 63 tasks.
+Process on GPU 3 started with 61 tasks.
+Process on GPU 2 started with 63 tasks.
+Processing model: Qwen/Qwen3-4B
+Process on GPU 1 started with 63 tasks.
+Process on GPU 3 started with 61 tasks.
+Process on GPU 2 started with 63 tasks.
+Process on GPU 0 started with 63 tasks.
+Saved chart to entropy_chart_microsoft_phi-2.png
+Saved chart to entropy_chart_Qwen_Qwen3-4B.png

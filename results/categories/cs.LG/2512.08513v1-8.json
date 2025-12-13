@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2512.08513v1",
+  "category": "cs.LG",
+  "models": {
+    "microsoft/phi-2": {
+      "base_entropy": 2.234375,
+      "description_entropy": 2.248046875,
+      "description_used": "Machine Learning"
+    },
+    "Qwen/Qwen3-4B": {
+      "base_entropy": 2.0,
+      "description_entropy": 2.0,
+      "description_used": "Machine Learning"
+    }
+  }
+}

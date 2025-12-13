@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2107.06640v3",
+  "category": "cs.MS",
+  "models": {
+    "microsoft/phi-2": {
+      "base_entropy": 2.876953125,
+      "description_entropy": 2.88671875,
+      "description_used": "Mathematical Software"
+    },
+    "Qwen/Qwen3-4B": {
+      "base_entropy": 2.9375,
+      "description_entropy": 2.875,
+      "description_used": "Mathematical Software"
+    }
+  }
+}

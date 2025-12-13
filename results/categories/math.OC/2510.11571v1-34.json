@@ -1,0 +1,16 @@
+{
+  "arxiv_id": "2510.11571v1",
+  "category": "math.OC",
+  "models": {
+    "microsoft/phi-2": {
+      "base_entropy": 2.19140625,
+      "description_entropy": 2.158203125,
+      "description_used": "Optimization and Control"
+    },
+    "Qwen/Qwen3-4B": {
+      "base_entropy": 2.359375,
+      "description_entropy": 2.296875,
+      "description_used": "Optimization and Control"
+    }
+  }
+}
