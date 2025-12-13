@@ -1,0 +1,20 @@
+\begin{table}
+\caption{Per-Category Paired T-Test Results}
+\label{tab:category_ttest}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Category & Model & N & Mean Reduction & SE & T-Stat & P-Value & CI Lower & CI Upper & Significant \\
+\midrule
+cs.CL & microsoft/phi-2 & 50 & 0.019883 & 0.004977 & 3.994633 & 0.000109 & 0.009880 & 0.029885 & True \\
+cs.CL & Qwen/Qwen3-4B & 50 & 0.020625 & 0.004879 & 4.227339 & 0.000051 & 0.010820 & 0.030430 & True \\
+cs.IT & microsoft/phi-2 & 50 & 0.010117 & 0.004563 & 2.217301 & 0.015636 & 0.000948 & 0.019287 & True \\
+cs.IT & Qwen/Qwen3-4B & 50 & -0.001094 & 0.005863 & -0.186538 & 0.573604 & -0.012877 & 0.010689 & False \\
+cs.LG & microsoft/phi-2 & 50 & 0.003613 & 0.003702 & 0.976136 & 0.166896 & -0.003825 & 0.011052 & False \\
+cs.LG & Qwen/Qwen3-4B & 50 & 0.026875 & 0.005007 & 5.367517 & 0.000001 & 0.016813 & 0.036937 & True \\
+cs.MS & microsoft/phi-2 & 50 & 0.008203 & 0.004736 & 1.732171 & 0.044767 & -0.001314 & 0.017720 & True \\
+cs.MS & Qwen/Qwen3-4B & 50 & 0.030937 & 0.005795 & 5.338831 & 0.000001 & 0.019292 & 0.042583 & True \\
+math.OC & microsoft/phi-2 & 50 & 0.030312 & 0.005175 & 5.857735 & 0.000000 & 0.019913 & 0.040712 & True \\
+math.OC & Qwen/Qwen3-4B & 50 & 0.040156 & 0.005973 & 6.723132 & 0.000000 & 0.028153 & 0.052159 & True \\
+\bottomrule
+\end{tabular}
+\end{table}
