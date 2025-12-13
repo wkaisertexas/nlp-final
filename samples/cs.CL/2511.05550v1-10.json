@@ -1,0 +1,23 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 10,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Factual and Musical Evaluation Metrics for Music Language Models",
+  "abstract": "Music language models (Music LMs), like vision language models, leverage multimodal representations to answer natural language queries about musical audio recordings. Although Music LMs are reportedly improving, we find that current evaluations fail to capture whether their answers are correct. Specifically, for all Music LMs that we examine, widely-used evaluation metrics such as BLEU, METEOR, and BERTScore fail to measure anything beyond linguistic fluency of the model's responses. To measure the true performance of Music LMs, we propose (1) a better general-purpose evaluation metric for Music LMs adapted to the music domain and (2) a factual evaluation framework to quantify the correctness of a Music LM's responses. Our framework is agnostic to the modality of the question-answering model and could be generalized to quantify performance in other open-ended question-answering domains. We use open datasets in our experiments and will release all code on publication.",
+  "arxiv_url": "http://arxiv.org/abs/2511.05550v1",
+  "arxiv_id": "2511.05550v1",
+  "published": "2025-11-02T18:08:26Z",
+  "updated": "2025-11-02T18:08:26Z",
+  "authors": [
+    "Daniel Chenyu Lin",
+    "Michael Freeman",
+    "John Thickstun"
+  ],
+  "categories": [
+    "cs.SD",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.05550v1"
+}

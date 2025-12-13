@@ -1,0 +1,33 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 48,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Graph Deep Learning for Intracranial Aneurysm Blood Flow Simulation and Risk Assessment",
+  "abstract": "Intracranial aneurysms remain a major cause of neurological morbidity and mortality worldwide, where rupture risk is tightly coupled to local hemodynamics particularly wall shear stress and oscillatory shear index. Conventional computational fluid dynamics simulations provide accurate insights but are prohibitively slow and require specialized expertise. Clinical imaging alternatives such as 4D Flow MRI offer direct in-vivo measurements, yet their spatial resolution remains insufficient to capture the fine-scale shear patterns that drive endothelial remodeling and rupture risk while being extremely impractical and expensive. We present a graph neural network surrogate model that bridges this gap by reproducing full-field hemodynamics directly from vascular geometries in less than one minute per cardiac cycle. Trained on a comprehensive dataset of high-fidelity simulations of patient-specific aneurysms, our architecture combines graph transformers with autoregressive predictions to accurately simulate blood flow, wall shear stress, and oscillatory shear index. The model generalizes across unseen patient geometries and inflow conditions without mesh-specific calibration. Beyond accelerating simulation, our framework establishes the foundation for clinically interpretable hemodynamic prediction. By enabling near real-time inference integrated with existing imaging pipelines, it allows direct comparison with hospital phase-diagram assessments and extends them with physically grounded, high-resolution flow fields. This work transforms high-fidelity simulations from an expert-only research tool into a deployable, data-driven decision support system. Our full pipeline delivers high-resolution hemodynamic predictions within minutes of patient imaging, without requiring computational specialists, marking a step-change toward real-time, bedside aneurysm analysis.",
+  "arxiv_url": "http://arxiv.org/abs/2512.09013v1",
+  "arxiv_id": "2512.09013v1",
+  "published": "2025-12-09T18:31:35Z",
+  "updated": "2025-12-09T18:31:35Z",
+  "authors": [
+    "Paul Garnier",
+    "Pablo Jeken-Rico",
+    "Vincent Lannelongue",
+    "Chiara Faitini",
+    "Aurèle Goetz",
+    "Lea Chanvillard",
+    "Ramy Nemer",
+    "Jonathan Viquerat",
+    "Ugo Pelissier",
+    "Philippe Meliga",
+    "Jacques Sédat",
+    "Thomas Liebig",
+    "Yves Chau",
+    "Elie Hachem"
+  ],
+  "categories": [
+    "cs.LG",
+    "physics.flu-dyn"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.09013v1"
+}

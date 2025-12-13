@@ -1,0 +1,22 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 10,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "SPUX Framework: a Scalable Package for Bayesian Uncertainty Quantification and Propagation",
+  "abstract": "We present SPUX - a modular framework for Bayesian inference enabling uncertainty quantification and propagation in linear and nonlinear, deterministic and stochastic models, and supporting Bayesian model selection. SPUX can be coupled to any serial or parallel application written in any programming language, (e.g. including Python, R, Julia, C/C++, Fortran, Java, or a binary executable), scales effortlessly from serial runs on a personal computer to parallel high performance computing clusters, and aims to provide a platform particularly suited to support and foster reproducibility in computational science. We illustrate SPUX capabilities for a simple yet representative random walk model, describe how to couple different types of user applications, and showcase several readily available examples from environmental sciences. In addition to available state-of-the-art numerical inference algorithms including EMCEE, PMCMC (PF) and SABC, the open source nature of the SPUX framework and the explicit description of the hierarchical parallel SPUX executors should also greatly simplify the implementation and usage of other inference and optimization techniques.",
+  "arxiv_url": "http://arxiv.org/abs/2105.05969v1",
+  "arxiv_id": "2105.05969v1",
+  "published": "2021-05-12T21:16:24Z",
+  "updated": "2021-05-12T21:16:24Z",
+  "authors": [
+    "Jonas Šukys",
+    "Marco Bacci"
+  ],
+  "categories": [
+    "stat.CO",
+    "cs.CE",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.05969v1"
+}

@@ -1,0 +1,24 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 36,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Reusability in MLOps: Leveraging Ports and Adapters to Build a Microservices Architecture for the Maritime Domain",
+  "abstract": "ML-Enabled Systems (MLES) are inherently complex since they require multiple components to achieve their business goal. This experience report showcases the software architecture reusability techniques applied while building Ocean Guard, an MLES for anomaly detection in the maritime domain. In particular, it highlights the challenges and lessons learned to reuse the Ports and Adapters pattern to support building multiple microservices from a single codebase. This experience report hopes to inspire software engineers, machine learning engineers, and data scientists to apply the Hexagonal Architecture pattern to build their MLES.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08657v1",
+  "arxiv_id": "2512.08657v1",
+  "published": "2025-12-09T14:43:23Z",
+  "updated": "2025-12-09T14:43:23Z",
+  "authors": [
+    "Renato Cordeiro Ferreira",
+    "Aditya Dhinavahi",
+    "Rowanne Trapmann",
+    "Willem-Jan van den Heuvel"
+  ],
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08657v1"
+}

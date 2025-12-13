@@ -1,0 +1,27 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 20,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Bringing Trimmed Serendipity Methods to Computational Practice in Firedrake",
+  "abstract": "We present an implementation of the trimmed serendipity finite element family, using the open source finite element package Firedrake. The new elements can be used seamlessly within the software suite for problems requiring $H^1$, \\hcurl, or \\hdiv-conforming elements on meshes of squares or cubes. To test how well trimmed serendipity elements perform in comparison to traditional tensor product elements, we perform a sequence of numerical experiments including the primal Poisson, mixed Poisson, and Maxwell cavity eigenvalue problems. Overall, we find that the trimmed serendipity elements converge, as expected, at the same rate as the respective tensor product elements while being able to offer significant savings in the time or memory required to solve certain problems.",
+  "arxiv_url": "http://arxiv.org/abs/2104.12986v2",
+  "arxiv_id": "2104.12986v2",
+  "published": "2021-04-27T05:25:02Z",
+  "updated": "2021-10-08T18:14:38Z",
+  "authors": [
+    "Justin Crum",
+    "Cyrus Cheng",
+    "David A. Ham",
+    "Lawrence Mitchell",
+    "Robert C. Kirby",
+    "Joshua A. Levine",
+    "Andrew Gillette"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.MS",
+    "math.AP"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2104.12986v2"
+}

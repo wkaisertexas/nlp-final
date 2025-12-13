@@ -1,0 +1,22 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 29,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "On the Complexity and Parallel Implementation of Hensel's Lemma and Weierstrass Preparation",
+  "abstract": "Hensel's lemma, combined with repeated applications of Weierstrass preparation theorem, allows for the factorization of polynomials with multivariate power series coefficients. We present a complexity analysis for this method and leverage those results to guide the load-balancing of a parallel implementation to concurrently update all factors. In particular, the factorization creates a pipeline where the terms of degree k of the first factor are computed simultaneously with the terms of degree k-1 of the second factor, etc. An implementation challenge is the inherent irregularity of computational work between factors, as our complexity analysis reveals. Additional resource utilization and load-balancing is achieved through the parallelization of Weierstrass preparation. Experimental results show the efficacy of this mixed parallel scheme, achieving up to 9x parallel speedup on 12 cores.",
+  "arxiv_url": "http://arxiv.org/abs/2105.10798v2",
+  "arxiv_id": "2105.10798v2",
+  "published": "2021-05-22T19:26:52Z",
+  "updated": "2021-07-02T18:50:05Z",
+  "authors": [
+    "Alexander Brandt",
+    "Marc Moreno Maza"
+  ],
+  "categories": [
+    "cs.SC",
+    "cs.DC",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.10798v2"
+}

@@ -1,0 +1,23 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 21,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Non-spherical minimizers in the generalized liquid drop model for Yukawa and truncated Coulomb potentials",
+  "abstract": "We investigate generalized liquid drop models with screened Riesz-type interactions, focusing in particular on truncated Coulomb and Yukawa potentials in three dimensions. While the classical Gamow model with Coulomb interaction is conjectured to admit only spherical minimizers below a critical mass and no minimizer above, we show that this conjecture fails if the interaction is screened. In the case of truncated Coulomb and Yukawa potentials, we establish the existence of non-spherical minimizers for some values of the screening parameter. This gives the first evidence of such minimizers in the class of repulsive, radial, and radially nonincreasing kernels in three dimensions. Our approach relies on a comparison of the energy-per-mass ratios of balls and cylinders, in contrast with recent two-dimensional results obtained via $Γ$-convergence. We further show that in the unscreened Riesz case, the conjecture remains consistent, though delicate. Indeed we observe that the energy-per-mass ratios of balls and of cylinders are surprisingly close.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11893v1",
+  "arxiv_id": "2510.11893v1",
+  "published": "2025-10-13T19:52:50Z",
+  "updated": "2025-10-13T19:52:50Z",
+  "authors": [
+    "Lia Bronsard",
+    "Benoît Merlet",
+    "Marc Pegon"
+  ],
+  "categories": [
+    "math.AP",
+    "math-ph",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11893v1"
+}

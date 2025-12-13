@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 50,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "An MDL-Style Cost Functional KC, Distribution-Preserving Reductions ($A2^d$), and an $AC^0$+log Lower Bound for 3SAT via Balanced 3XOR",
+  "abstract": "We introduce a model-agnostic MDL-style cost functional $K_C$ for resource-bounded classifiers and prove a Total-Variation stable reduction lemma ($A2^d$) for distribution-preserving many-to-one reductions. On a balanced distribution of random 3XOR instances (with co-rank $t'=Θ(n)$) we obtain a size-aware lower bound against P-uniform AC^0+log models: $\\Pr[M=χ] \\le \\frac{1}{2} + s(N)\\exp(-α_d m^{c/d})$ with an absolute $c \\in (0,1)$ (e.g., $c=1/3$ gives $β_d=1/(3d)$). A deterministic, injective 3XOR->3SAT translation (four 3-clauses per XOR, no auxiliaries) is $δ=0$ measure-preserving on its image window; by $A2^d$ the bound transfers to 3SAT. This yields, to our knowledge, the first explicit $K_C$-reading of such size-aware bounds under a $δ=0$ measure-preserving reduction in small-depth circuit lower bounds. We provide artifacts (generator -> DIMACS -> verification) with match-rate 1.0.",
+  "arxiv_url": "http://arxiv.org/abs/2509.14305v1",
+  "arxiv_id": "2509.14305v1",
+  "published": "2025-09-17T15:03:09Z",
+  "updated": "2025-09-17T15:03:09Z",
+  "authors": [
+    "Marko Lela"
+  ],
+  "categories": [
+    "cs.CC",
+    "cs.IT",
+    "cs.LO"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.14305v1"
+}

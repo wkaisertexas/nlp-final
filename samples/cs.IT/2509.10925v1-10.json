@@ -1,0 +1,20 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 10,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Detectability Thresholds for Network Attacks on Static Graphs and Temporal Networks: Information-Theoretic Limits and Nearly-Optimal Tests",
+  "abstract": "We develop a consolidated theory for the detectability of network-borne attacks under two canonical observation models: (i) a static graph drawn from an Erdos-Renyi background with a planted anomalous community, and (ii) a temporal interaction network modeled by multivariate point processes (Poisson or Hawkes). Our main contribution is to match, up to universal constants, information-theoretic lower and upper bounds that govern when reliable testing is possible. In the static case, the core quantity is the accumulated edgewise signal k^2 * chi^2(Bern(p+Delta) || Bern(p)), where chi^2 ~ Delta^2 / [p(1-p)] for small Delta; detection is impossible when this falls below c * log n, and a non-backtracking spectral statistic succeeds above C * log n. In the temporal case, detectability is controlled by the KL information rate I contributed by internal edges over a window of length T, yielding a threshold T I >= log n; a likelihood-based cumulative-sum (CUSUM) test achieves first-order optimal delay approximately abs(log alpha) / I at false-alarm level alpha. We also quantify robustness to bounded edge perturbations and outline conditional statistical-computational separations. A brief case study shows how to turn these bounds into concrete design choices.",
+  "arxiv_url": "http://arxiv.org/abs/2509.10925v1",
+  "arxiv_id": "2509.10925v1",
+  "published": "2025-09-13T17:58:23Z",
+  "updated": "2025-09-13T17:58:23Z",
+  "authors": [
+    "Abdulkader Hajjouz",
+    "Elena Avksentieva"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.10925v1"
+}

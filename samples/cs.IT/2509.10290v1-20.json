@@ -1,0 +1,26 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 20,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Energy Efficiency for Massive MIMO Integrated Sensing and Communication Systems",
+  "abstract": "This paper explores the energy efficiency (EE) of integrated sensing and communication (ISAC) systems employing massive multiple-input multiple-output (mMIMO) techniques to leverage spatial beamforming gains for both communication and sensing. We focus on an mMIMO-ISAC system operating in an orthogonal frequency-division multiplexing setting with a uniform planar array, zero-forcing downlink transmission, and mono-static radar sensing to exploit multi-carrier channel diversity. By deriving closed-form expressions for the achievable communication rate and Cramér-Rao bounds (CRBs), we are able to determine the overall EE in closed-form. A power allocation problem is then formulated to maximize the system's EE by balancing communication and sensing efficiency while satisfying communication rate requirements and CRB constraints. Through a detailed analysis of CRB properties, we reformulate the problem into a more manageable form and leverage Dinkelbach's and successive convex approximation (SCA) techniques to develop an efficient iterative algorithm. A novel initialization strategy is also proposed to ensure high-quality feasible starting points for the iterative optimization process. Extensive simulations demonstrate the significant performance improvement of the proposed approach over baseline approaches. Results further reveal that as communication spectral efficiency rises, the influence of sensing EE on the overall system EE becomes more pronounced, even in sensing-dominated scenarios. Specifically, in the high $ω$ regime of $2 \\times 10^{-3}$, we observe a 16.7\\% reduction in overall EE when spectral efficiency increases from $4$ to $8$ bps/Hz, despite the system being sensing-dominated.",
+  "arxiv_url": "http://arxiv.org/abs/2509.10290v1",
+  "arxiv_id": "2509.10290v1",
+  "published": "2025-09-12T14:30:03Z",
+  "updated": "2025-09-12T14:30:03Z",
+  "authors": [
+    "Huy T. Nguyen",
+    "Van-Dinh Nguyen",
+    "Nhan Thanh Nguyen",
+    "Nguyen Cong Luong",
+    "Vo-Nguyen Quoc Bao",
+    "Hien Quoc Ngo",
+    "Dusit Niyato",
+    "Symeon Chatzinotas"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.10290v1"
+}

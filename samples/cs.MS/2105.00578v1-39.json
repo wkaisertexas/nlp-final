@@ -1,0 +1,24 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 39,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Sphynx: a parallel multi-GPU graph partitioner for distributed-memory systems",
+  "abstract": "Graph partitioning has been an important tool to partition the work among several processors to minimize the communication cost and balance the workload. While accelerator-based supercomputers are emerging to be the standard, the use of graph partitioning becomes even more important as applications are rapidly moving to these architectures. However, there is no distributed-memory parallel, multi-GPU graph partitioner available for applications. We developed a spectral graph partitioner, Sphynx, using the portable, accelerator-friendly stack of the Trilinos framework. In Sphynx, we allow using different preconditioners and exploit their unique advantages. We use Sphynx to systematically evaluate the various algorithmic choices in spectral partitioning with a focus on the GPU performance. We perform those evaluations on two distinct classes of graphs: regular (such as meshes, matrices from finite element methods) and irregular (such as social networks and web graphs), and show that different settings and preconditioners are needed for these graph classes. The experimental results on the Summit supercomputer show that Sphynx is the fastest alternative on irregular graphs in an application-friendly setting and obtains a partitioning quality close to ParMETIS on regular graphs. When compared to nvGRAPH on a single GPU, Sphynx is faster and obtains better balance and better quality partitions. Sphynx provides a good and robust partitioning method across a wide range of graphs for applications looking for a GPU-based partitioner.",
+  "arxiv_url": "http://arxiv.org/abs/2105.00578v1",
+  "arxiv_id": "2105.00578v1",
+  "published": "2021-05-02T23:47:28Z",
+  "updated": "2021-05-02T23:47:28Z",
+  "authors": [
+    "Seher Acer",
+    "Erik G Boman",
+    "Christian A Glusa",
+    "Sivasankaran Rajamanickam"
+  ],
+  "categories": [
+    "cs.DC",
+    "cs.DM",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.00578v1"
+}

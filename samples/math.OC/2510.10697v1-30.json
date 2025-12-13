@@ -1,0 +1,20 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 30,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Mean-square and linear convergence of a stochastic proximal point algorithm in metric spaces of nonpositive curvature",
+  "abstract": "We define a stochastic variant of the proximal point algorithm in the general setting of nonlinear (separable) Hadamard spaces for approximating zeros of the mean of a stochastically perturbed monotone vector field and prove its convergence under a suitable strong monotonicity assumption, together with a probabilistic independence assumption and a separability assumption on the tangent spaces. As a particular case, our results transfer previous work by P. Bianchi on that method in Hilbert spaces for the first time to Hadamard manifolds. Moreover, our convergence proof is fully effective and allows for the construction of explicit rates of convergence for the iteration towards the (unique) solution both in mean and almost surely. These rates are moreover highly uniform, being independent of most data surrounding the iteration, space or distribution. In that generality, these rates are novel already in the context of Hilbert spaces. Linear nonasymptotic guarantees under additional second-moment conditions on the Yosida approximates and special cases of stochastic convex minimization are discussed.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10697v1",
+  "arxiv_id": "2510.10697v1",
+  "published": "2025-10-12T16:54:04Z",
+  "updated": "2025-10-12T16:54:04Z",
+  "authors": [
+    "Nicholas Pischke"
+  ],
+  "categories": [
+    "math.OC",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10697v1"
+}

@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 14,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Graph-Enhanced Retrieval-Augmented Question Answering for E-Commerce Customer Support",
+  "abstract": "E-Commerce customer support requires quick and accurate answers grounded in product data and past support cases. This paper develops a novel retrieval-augmented generation (RAG) framework that uses knowledge graphs (KGs) to improve the relevance of the answer and the factual grounding. We examine recent advances in knowledge-augmented RAG and chatbots based on large language models (LLM) in customer support, including Microsoft's GraphRAG and hybrid retrieval architectures. We then propose a new answer synthesis algorithm that combines structured subgraphs from a domain-specific KG with text documents retrieved from support archives, producing more coherent and grounded responses. We detail the architecture and knowledge flow of our system, provide comprehensive experimental evaluation, and justify its design in real-time support settings. Our implementation demonstrates 23\\% improvement in factual accuracy and 89\\% user satisfaction in e-Commerce QA scenarios.",
+  "arxiv_url": "http://arxiv.org/abs/2509.14267v1",
+  "arxiv_id": "2509.14267v1",
+  "published": "2025-09-15T04:17:42Z",
+  "updated": "2025-09-15T04:17:42Z",
+  "authors": [
+    "Piyushkumar Patel"
+  ],
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.14267v1"
+}

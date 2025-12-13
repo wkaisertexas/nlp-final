@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 7,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Geoffrion's theorem beyond finiteness and rationality",
+  "abstract": "Geoffrion's theorem is a fundamental result from mathematical programming assessing the quality of Lagrangian relaxation, a standard technique to get bounds for integer programs. An often implicit condition is that the set of feasible solutions is finite or described by rational linear constraints. However, we show through concrete examples that the conclusion of Geoffrion's theorem does not necessarily hold when this condition is dropped. We then provide sufficient conditions ensuring the validity of the result even when the feasible set is not finite and cannot be described using finitely-many linear constraints.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10966v1",
+  "arxiv_id": "2510.10966v1",
+  "published": "2025-10-13T03:19:01Z",
+  "updated": "2025-10-13T03:19:01Z",
+  "authors": [
+    "Santanu S. Dey",
+    "Frédéric Meunier",
+    "Diego Moran Ramirez"
+  ],
+  "categories": [
+    "math.OC",
+    "cs.DM"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10966v1"
+}

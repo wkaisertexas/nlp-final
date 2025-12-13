@@ -1,0 +1,23 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 35,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Efficient algorithms for computing rank-revealing factorizations on a GPU",
+  "abstract": "Standard rank-revealing factorizations such as the singular value decomposition and column pivoted QR factorization are challenging to implement efficiently on a GPU. A major difficulty in this regard is the inability of standard algorithms to cast most operations in terms of the Level-3 BLAS. This paper presents two alternative algorithms for computing a rank-revealing factorization of the form $A = U T V^*$, where $U$ and $V$ are orthogonal and $T$ is triangular. Both algorithms use randomized projection techniques to cast most of the flops in terms of matrix-matrix multiplication, which is exceptionally efficient on the GPU. Numerical experiments illustrate that these algorithms achieve an order of magnitude acceleration over finely tuned GPU implementations of the SVD while providing low-rank approximation errors close to that of the SVD.",
+  "arxiv_url": "http://arxiv.org/abs/2106.13402v2",
+  "arxiv_id": "2106.13402v2",
+  "published": "2021-06-25T03:19:58Z",
+  "updated": "2023-05-21T19:47:27Z",
+  "authors": [
+    "Nathan Heavner",
+    "Chao Chen",
+    "Abinand Gopal",
+    "Per-Gunnar Martinsson"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2106.13402v2"
+}

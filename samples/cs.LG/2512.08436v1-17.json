@@ -1,0 +1,22 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 17,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Beyond Wave Variables: A Data-Driven Ensemble Approach for Enhanced Teleoperation Transparency and Stability",
+  "abstract": "Time delays in communication channels present significant challenges for bilateral teleoperation systems, affecting both transparency and stability. Although traditional wave variable-based methods for a four-channel architecture ensure stability via passivity, they remain vulnerable to wave reflections and disturbances like variable delays and environmental noise. This article presents a data-driven hybrid framework that replaces the conventional wave-variable transform with an ensemble of three advanced sequence models, each optimized separately via the state-of-the-art Optuna optimizer, and combined through a stacking meta-learner. The base predictors include an LSTM augmented with Prophet for trend correction, an LSTM-based feature extractor paired with clustering and a random forest for improved regression, and a CNN-LSTM model for localized and long-term dynamics. Experimental validation was performed in Python using data generated from the baseline system implemented in MATLAB/Simulink. The results show that our optimized ensemble achieves a transparency comparable to the baseline wave-variable system under varying delays and noise, while ensuring stability through passivity constraints.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08436v1",
+  "arxiv_id": "2512.08436v1",
+  "published": "2025-12-09T10:06:05Z",
+  "updated": "2025-12-09T10:06:05Z",
+  "authors": [
+    "Nour Mitiche",
+    "Farid Ferguene",
+    "Mourad Oussalah"
+  ],
+  "categories": [
+    "eess.SY",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08436v1"
+}

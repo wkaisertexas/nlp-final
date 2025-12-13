@@ -1,0 +1,22 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 19,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Manifolds.jl: An Extensible Julia Framework for Data Analysis on Manifolds",
+  "abstract": "We present the Julia package Manifolds$.$jl, providing a fast and easy-to-use library of Riemannian manifolds and Lie groups. This package enables working with data defined on a Riemannian manifold, such as the circle, the sphere, symmetric positive definite matrices, or one of the models for hyperbolic spaces. We introduce a common interface, available in ManifoldsBase$.$jl, with which new manifolds, applications, and algorithms can be implemented. We demonstrate the utility of Manifolds$.$jl using Bézier splines, an optimization task on manifolds, and principal component analysis on nonlinear data. In a benchmark, Manifolds$.$jl outperforms all comparable packages for low-dimensional manifolds in speed; over Python and Matlab packages, the improvement is often several orders of magnitude, while over C/C++ packages, the improvement is two-fold. For high-dimensional manifolds, it outperforms all packages except for Tensorflow-Riemopt, which is specifically tailored for high-dimensional manifolds.",
+  "arxiv_url": "http://arxiv.org/abs/2106.08777v3",
+  "arxiv_id": "2106.08777v3",
+  "published": "2021-06-16T13:36:17Z",
+  "updated": "2023-06-12T07:55:16Z",
+  "authors": [
+    "Seth D. Axen",
+    "Mateusz Baran",
+    "Ronny Bergmann",
+    "Krzysztof Rzecki"
+  ],
+  "categories": [
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2106.08777v3"
+}

@@ -1,0 +1,20 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 11,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Fast Evaluation of Finite Element Weak Forms Using Python Tensor Contraction Packages",
+  "abstract": "In finite element calculations, the integral forms are usually evaluated using nested loops over elements, and over quadrature points. Many such forms (e.g. linear or multi-linear) can be expressed in a compact way, without the explicit loops, using a single tensor contraction expression by employing the Einstein summation convention. To automate this process and leverage existing high performance codes, we first introduce a notation allowing trivial differentiation of multi-linear finite element forms. Based on that we propose and describe a new transpiler from Einstein summation based expressions, augmented to allow defining multi-linear finite element weak forms, to regular tensor contraction expressions. The resulting expressions are compatible with a number of Python scientific computing packages, that implement, optimize and in some cases parallelize the general tensor contractions. We assess the performance of those packages, as well as the influence of operand memory layouts and tensor contraction paths optimizations on the elapsed time and memory requirements of the finite element form evaluations. We also compare the efficiency of the transpiled weak form implementations to the C-based functions available in the finite element package SfePy.",
+  "arxiv_url": "http://arxiv.org/abs/2107.04121v1",
+  "arxiv_id": "2107.04121v1",
+  "published": "2021-07-07T15:08:24Z",
+  "updated": "2021-07-07T15:08:24Z",
+  "authors": [
+    "Robert Cimrman"
+  ],
+  "categories": [
+    "cs.MS",
+    "math.NA"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2107.04121v1"
+}

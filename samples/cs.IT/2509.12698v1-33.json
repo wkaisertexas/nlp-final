@@ -1,0 +1,26 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 33,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Low-Altitude UAV Tracking via Sensing-Assisted Predictive Beamforming",
+  "abstract": "Sensing-assisted predictive beamforming, as one of the enabling technologies for emerging integrated sensing and communication (ISAC) paradigm, shows significant promise for enhancing various future unmanned aerial vehicle (UAV) applications. However, current works predominately emphasized on spectral efficiency enhancement, while the impact of such beamforming techniques on the communication reliability was largely unexplored and challenging to characterize. To fill this research gap and tackle this issue, this paper investigates outage capacity maximization for UAV tracking under the sensing-assisted predictive beamforming scheme. Specifically, a cellular-connected UAV tracking scheme is proposed leveraging extended Kalman filtering (EKF), where the predicted UAV trajectory, sensing duration ratio, and target constant received signal-to-noise ratio (SNR) are jointly optimized to maximize the outage capacity at each time slot. To address the implicit nature of the objective function, closed-form approximations of the outage probabilities (OPs) at both prediction and measurement stages of each time slot are proposed based on second-order Taylor expansions, providing an efficient and full characterization of outage capacity. Subsequently, an efficient algorithm is proposed based on a combination of bisection search and successive convex approximation (SCA) to address the non-convex optimization problem with guaranteed convergence. To further reduce computational complexity, a second efficient algorithm is developed based on alternating optimization (AO). Simulation results validate the accuracy of the derived OP approximations, the effectiveness of the proposed algorithms, and the significant outage capacity enhancement over various benchmarks, while also indicating a trade-off between decreasing path loss and enjoying wide beam coverage for outage capacity maximization.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12698v1",
+  "arxiv_id": "2509.12698v1",
+  "published": "2025-09-16T05:46:33Z",
+  "updated": "2025-09-16T05:46:33Z",
+  "authors": [
+    "Yifan Jiang",
+    "Qingqing Wu",
+    "Hongxun Hui",
+    "Wen Chen",
+    "Derrick Wing Kwan Ng"
+  ],
+  "categories": [
+    "eess.SP",
+    "cs.ET",
+    "cs.IT",
+    "eess.SY"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12698v1"
+}

@@ -1,0 +1,20 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 1,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Efficient recursive least squares solver for rank-deficient matrices",
+  "abstract": "Updating a linear least squares solution can be critical for near real-time signalprocessing applications. The Greville algorithm proposes a simple formula for updating the pseudoinverse of a matrix A $\\in$ R nxm with rank r. In this paper, we explicitly derive a similar formula by maintaining a general rank factorization, which we call rank-Greville. Based on this formula, we implemented a recursive least squares algorithm exploiting the rank-deficiency of A, achieving the update of the minimum-norm least-squares solution in O(mr) operations and, therefore, solving the linear least-squares problem from scratch in O(nmr) operations. We empirically confirmed that this algorithm displays a better asymptotic time complexity than LAPACK solvers for rank-deficient matrices. The numerical stability of rank-Greville was found to be comparable to Cholesky-based solvers. Nonetheless, our implementation supports exact numerical representations of rationals, due to its remarkable algebraic simplicity.",
+  "arxiv_url": "http://arxiv.org/abs/2106.11594v1",
+  "arxiv_id": "2106.11594v1",
+  "published": "2021-06-22T07:59:35Z",
+  "updated": "2021-06-22T07:59:35Z",
+  "authors": [
+    "Ruben Staub",
+    "Stephan N. Steinmann"
+  ],
+  "categories": [
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2106.11594v1"
+}

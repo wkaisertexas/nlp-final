@@ -1,0 +1,28 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 44,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Optimizing Native Sparse Attention with Latent Attention and Local Global Alternating Strategies",
+  "abstract": "In this work, we conduct a systematic analysis of Native Sparse Attention (NSA) and propose targeted improvements that enhance long-context modeling. A key insight is that alternating between local (sliding-window) and global (compression, selective) attention across layers, rather than using fixed patterns, enables more effective propagation of long-range dependencies and substantially boosts performance on long-sequence tasks. Meanwhile, we further refine NSA's branches with Latent Attention that the sliding-window branch is enhanced with Multi-head Latent Attention (MLA) while compression and selective branches adopt Group-head Latent Attention (GLA). These changes reduce KV-cache memory by 50\\% versus NSA while improving the model's common-sense reasoning and long-text understanding capabilities. Experiments on models from 340M to 1.3B parameters (trained on 15B and 100B tokens) show our method matches or exceeds full attention and native sparse attention in both common-sense reasoning and long-context understanding tasks.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00819v1",
+  "arxiv_id": "2511.00819v1",
+  "published": "2025-11-02T06:15:14Z",
+  "updated": "2025-11-02T06:15:14Z",
+  "authors": [
+    "Yuxuan Hu",
+    "Jianchao Tan",
+    "Jiaqi Zhang",
+    "Wen Zan",
+    "Pingwei Sun",
+    "Yifan Lu",
+    "Yerui Sun",
+    "Yuchen Xie",
+    "Xunliang Cai",
+    "Jing Zhang"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00819v1"
+}

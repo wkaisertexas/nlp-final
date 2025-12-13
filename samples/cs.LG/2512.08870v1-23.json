@@ -1,0 +1,24 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 23,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Fed-SE: Federated Self-Evolution for Privacy-Constrained Multi-Environment LLM Agents",
+  "abstract": "LLM agents are widely deployed in complex interactive tasks, yet privacy constraints often preclude centralized optimization and co-evolution across dynamic environments. While Federated Learning (FL) has proven effective on static datasets, its extension to the open-ended self-evolution of agents remains underexplored. Directly applying standard FL is challenging: heterogeneous tasks and sparse, trajectory-level rewards introduce severe gradient conflicts, destabilizing the global optimization process. To bridge this gap, we propose Fed-SE, a Federated Self-Evolution framework for LLM agents. Fed-SE establishes a local evolution-global aggregation paradigm. Locally, agents employ parameter-efficient fine-tuning on filtered, high-return trajectories to achieve stable gradient updates. Globally, Fed-SE aggregates updates within a low-rank subspace that disentangles environment-specific dynamics, effectively reducing negative transfer across clients. Experiments across five heterogeneous environments demonstrate that Fed-SE improves average task success rates by approximately 18% over federated baselines, validating its effectiveness in robust cross-environment knowledge transfer in privacy-constrained deployments.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08870v1",
+  "arxiv_id": "2512.08870v1",
+  "published": "2025-12-09T18:04:41Z",
+  "updated": "2025-12-09T18:04:41Z",
+  "authors": [
+    "Xiang Chen",
+    "Yuling Shi",
+    "Qizhen Lan",
+    "Yuchao Qiu",
+    "Xiaodong Gu"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08870v1"
+}

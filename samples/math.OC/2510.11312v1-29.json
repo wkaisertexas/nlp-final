@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 29,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Nonlinearly Preconditioned Gradient Methods: Momentum and Stochastic Analysis",
+  "abstract": "We study nonlinearly preconditioned gradient methods for smooth nonconvex optimization problems, focusing on sigmoid preconditioners that inherently perform a form of gradient clipping akin to the widely used gradient clipping technique. Building upon this idea, we introduce a novel heavy ball-type algorithm and provide convergence guarantees under a generalized smoothness condition that is less restrictive than traditional Lipschitz smoothness, thus covering a broader class of functions. Additionally, we develop a stochastic variant of the base method and study its convergence properties under different noise assumptions. We compare the proposed algorithms with baseline methods on diverse tasks from machine learning including neural network training.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11312v1",
+  "arxiv_id": "2510.11312v1",
+  "published": "2025-10-13T12:02:41Z",
+  "updated": "2025-10-13T12:02:41Z",
+  "authors": [
+    "Konstantinos Oikonomidis",
+    "Jan Quan",
+    "Panagiotis Patrinos"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11312v1"
+}

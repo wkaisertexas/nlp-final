@@ -1,0 +1,20 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 10,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Optimal transport paths with capacity induced cost function",
+  "abstract": "This article generalizes the study of ramified optimal transport with capacity constraint in transport multi-paths by generalizing the $\\mathbf{M}_α$ cost to $\\mathbf{M}_{α,c}$, which incorporates capacity constraints into the cost function. Equipped with $\\mathbf{M}_{α,c}$ cost, we prove the existence of optimal transport path, $\\mathbf{M}_{α,c}$ related inequalities, decomposition of any general transport paths, and occurrence of direct line segments in an optimal transport path.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10557v1",
+  "arxiv_id": "2510.10557v1",
+  "published": "2025-10-12T11:47:29Z",
+  "updated": "2025-10-12T11:47:29Z",
+  "authors": [
+    "Qinglan Xia",
+    "Haotian Sun"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10557v1"
+}

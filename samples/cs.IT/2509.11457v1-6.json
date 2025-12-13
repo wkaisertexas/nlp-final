@@ -1,0 +1,23 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 6,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Optimal single-mode squeezing for beam displacement sensing",
+  "abstract": "Estimation of an optical beam's transverse displacement is a canonical imaging problem fundamental to numerous optical imaging and sensing tasks. Quantum enhancements to the measurement precision in this problem have been studied extensively. However, previous studies have neither accounted for diffraction loss in full generality, nor have they addressed how to jointly optimize the spatial mode and the balance between squeezing and coherent amplitude. Here we show that, in the small-displacement limit, the seemingly intractable infinite-spatial-mode problem can be reduced to a compact three-mode interaction framework. We quantify the improvement afforded by an optimized single-spatial-mode Gaussian-state probe over the optimal classical laser probe, and show that a two-spatial-mode homodyne receiver is asymptotically optimal for the former in the limit of high probe energy. Our findings reveal a strategy for identifying quantum-optimal probes in the presence of generic multimode linear probe-target interaction and photon loss.",
+  "arxiv_url": "http://arxiv.org/abs/2509.11457v1",
+  "arxiv_id": "2509.11457v1",
+  "published": "2025-09-14T22:12:08Z",
+  "updated": "2025-09-14T22:12:08Z",
+  "authors": [
+    "Wenhua He",
+    "Christos N. Gagatsos",
+    "Dalziel J. Wilson",
+    "Saikat Guha"
+  ],
+  "categories": [
+    "quant-ph",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.11457v1"
+}

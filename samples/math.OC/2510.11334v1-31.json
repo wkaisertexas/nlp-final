@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 31,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Exponential convergence of multiagent systems with lack of connection",
+  "abstract": "Finding conditions ensuring consensus, i.e. convergence to a common value, for a networked system is of crucial interest, both for theoretical reasons and applications. This goal is harder to achieve when connections between agents are temporarily lost. Here, we prove that known conditions (introduced by Moreau) ensure an exponential convergence to consensus, with explicit rate of convergence. The key result is related to the length of the graph (i.e. the number of connections to reach a common agent): if this is large, then convergence is slow. This general result also provides conditions for convergence of second-order cooperative systems with lack of connections.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11334v1",
+  "arxiv_id": "2510.11334v1",
+  "published": "2025-10-13T12:28:47Z",
+  "updated": "2025-10-13T12:28:47Z",
+  "authors": [
+    "Fabio Ancona",
+    "Mohamed Bentaibi",
+    "Francesco Rossi"
+  ],
+  "categories": [
+    "math.OC",
+    "eess.SY"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11334v1"
+}

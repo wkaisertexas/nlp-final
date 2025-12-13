@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 13,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Multi-agent Power Grid Restoration Under Uncertainty Considering Coupled Transportation-Power Networks",
+  "abstract": "Restoring power distribution systems after extreme events such as tornadoes presents significant logistical and computational challenges. The complexity arises from the need to coordinate multiple repair crews under uncertainty, manage interdependent infrastructure failures, and respect strict sequencing and routing constraints. Existing methods often rely on deterministic heuristics or simplified models that fail to capture the interdependencies between power and transportation networks, do not adequately model uncertainty, and lack representation of the interrelated dynamics and dependencies among different types of repair crews--leading to suboptimal restoration outcomes. To address these limitations, we develop a stochastic two-stage mixed-integer programming framework for proactive crew allocation, assignment, and routing in power grid restoration. The primary objective of our framework is to minimize service downtime and enhance power restoration by efficiently coordinating repair operations under uncertainty. Multiple repair crews are modeled as distinct agents, enabling decentralized coordination and efficient task allocation across the network. To validate our approach, we conduct a case study using the IEEE 8500-node test feeder integrated with a real transportation network from the Dallas-Fort Worth (DFW) region. Additionally, we use tornado event data from the DFW area to construct realistic failure scenarios involving damaged grid components and transportation links. Results from our case study demonstrate that the proposed method enables more coordinated and efficient restoration strategies. The model facilitates real-time disaster response by supporting timely and practical power grid restoration, with a strong emphasis on interoperability and crew schedule coordination.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10399v2",
+  "arxiv_id": "2510.10399v2",
+  "published": "2025-10-12T01:28:12Z",
+  "updated": "2025-10-16T15:36:39Z",
+  "authors": [
+    "Harshal D. Kaushik",
+    "Roshni Anna Jacob",
+    "Souma Chowdhury",
+    "Jie Zhang"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10399v2"
+}

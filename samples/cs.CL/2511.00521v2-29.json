@@ -1,0 +1,25 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 29,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Reasoning Planning for Language Models",
+  "abstract": "Selecting an appropriate reasoning method for a given query remains a key challenge in language model generation. Existing approaches typically generate multiple candidate responses and use an aggregation strategy to select the output answer, often assuming that more candidate answers yield higher accuracy. We revisit this assumption through a rigorous theoretical analysis, deriving accuracy bounds for standard aggregation methods under fixed generation distributions and candidate sizes. Building on these insights, we introduce EPIC, an Ensemble Planning with Contrastive learning framework to learn a shared representation space that captures both model reasoning abilities and query-method compatibility. EPIC incorporates our probability bounds as a regularizer in a utility-driven optimization that balances accuracy and computational cost. Experiments on diverse mathematical reasoning tasks show that EPIC consistently selects optimal reasoning methods, improving accuracy while reducing computational overhead. Our code can be found at https://github.com/nguyenngocbaocmt02/EPIC.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00521v2",
+  "arxiv_id": "2511.00521v2",
+  "published": "2025-11-01T11:51:53Z",
+  "updated": "2025-11-10T03:30:17Z",
+  "authors": [
+    "Bao Nguyen",
+    "Hieu Trung Nguyen",
+    "Ruifeng She",
+    "Xiaojin Fu",
+    "Viet Anh Nguyen"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00521v2"
+}

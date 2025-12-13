@@ -1,0 +1,25 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 39,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Mitigating Individual Skin Tone Bias in Skin Lesion Classification through Distribution-Aware Reweighting",
+  "abstract": "Skin color has historically been a focal point of discrimination, yet fairness research in machine learning for medical imaging often relies on coarse subgroup categories, overlooking individual-level variations. Such group-based approaches risk obscuring biases faced by outliers within subgroups. This study introduces a distribution-based framework for evaluating and mitigating individual fairness in skin lesion classification. We treat skin tone as a continuous attribute rather than a categorical label, and employ kernel density estimation (KDE) to model its distribution. We further compare twelve statistical distance metrics to quantify disparities between skin tone distributions and propose a distance-based reweighting (DRW) loss function to correct underrepresentation in minority tones. Experiments across CNN and Transformer models demonstrate: (i) the limitations of categorical reweighting in capturing individual-level disparities, and (ii) the superior performance of distribution-based reweighting, particularly with Fidelity Similarity (FS), Wasserstein Distance (WD), Hellinger Metric (HM), and Harmonic Mean Similarity (HS). These findings establish a robust methodology for advancing fairness at individual level in dermatological AI systems, and highlight broader implications for sensitive continuous attributes in medical image analysis.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08733v1",
+  "arxiv_id": "2512.08733v1",
+  "published": "2025-12-09T15:45:20Z",
+  "updated": "2025-12-09T15:45:20Z",
+  "authors": [
+    "Kuniko Paxton",
+    "Zeinab Dehghani",
+    "Koorosh Aslansefat",
+    "Dhavalkumar Thakker",
+    "Yiannis Papadopoulos"
+  ],
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08733v1"
+}

@@ -1,0 +1,26 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 21,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Sustainable LSTM-Based Precoding for RIS-Aided mmWave MIMO Systems with Implicit CSI",
+  "abstract": "In this paper, we propose a sustainable long short-term memory (LSTM)-based precoding framework for reconfigurable intelligent surface (RIS)-assisted millimeter-wave (mmWave) MIMO systems. Instead of explicit channel state information (CSI) estimation, the framework exploits uplink pilot sequences to implicitly learn channel characteristics, reducing both pilot overhead and inference complexity. Practical hardware constraints are addressed by incorporating the phase-dependent amplitude model of RIS elements, while a multi-label training strategy improves robustness when multiple near-optimal codewords yield comparable performance. Simulations show that the proposed design achieves over 90% of the spectral efficiency of exhaustive search (ES) with only 2.2% of its computation time, cutting energy consumption by nearly two orders of magnitude. The method also demonstrates resilience under distribution mismatch and scalability to larger RIS arrays, making it a practical and energy-efficient solution for sustainable 6G wireless networks.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12658v2",
+  "arxiv_id": "2509.12658v2",
+  "published": "2025-09-16T04:29:14Z",
+  "updated": "2025-10-08T06:53:44Z",
+  "authors": [
+    "Po-Heng Chou",
+    "Jiun-Jia Wu",
+    "Wan-Jen Huang",
+    "Ronald Y. Chang"
+  ],
+  "categories": [
+    "eess.SP",
+    "cs.AI",
+    "cs.IT",
+    "cs.LG",
+    "cs.NI"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12658v2"
+}

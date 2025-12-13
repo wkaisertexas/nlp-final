@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 49,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Performance Index Shaping for Closed-loop Optimal Control",
+  "abstract": "The design of the performance index, also referred to as cost or reward shaping, is central to both optimal control and reinforcement learning, as it directly determines the behaviors, trade-offs, and objectives that the resulting control laws seek to achieve. A commonly used approach for this inference task in recent years is differentiable trajectory optimization, which allows gradients to be computed with respect to cost parameters by differentiating through an optimal control solver. However, this method often requires repeated solving of the underlying optimal control problem at every iteration, making the method computationally expensive. In this work, assuming known dynamics, we propose a novel framework that analytically links the performance index to the resulting closed-loop optimal control law, thereby transforming a typically bi-level inverse problem into a tractable single-level formulation. Our approach is motivated by the question: given a closed-loop control law that solves an infinite-horizon optimal control problem, how does this law change when the performance index is modified with additional terms? This formulation yields closed-form characterizations for broad classes of systems and performance indices, which not only facilitate interpretation and stability analysis, but also provide insight into the robust stability and input-to-state stable behavior of the resulting nonlinear closed-loop system. Moreover, this analytical perspective enables the generalization of our approach to diverse design objectives, yielding a unifying framework for performance index shaping. Given specific design objectives, we propose a systematic methodology to guide the shaping of the performance index and thereby design the resulting optimal control law.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10202v1",
+  "arxiv_id": "2510.10202v1",
+  "published": "2025-10-11T13:05:46Z",
+  "updated": "2025-10-11T13:05:46Z",
+  "authors": [
+    "Ayush Rai",
+    "Shaoshuai Mou",
+    "Brian D. O. Anderson"
+  ],
+  "categories": [
+    "eess.SY",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10202v1"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 23,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Word Salad Chopper: Reasoning Models Waste A Ton Of Decoding Budget On Useless Repetitions, Self-Knowingly",
+  "abstract": "Large Reasoning Models (LRMs) are often bottlenecked by the high cost of output tokens. We show that a significant portion of these tokens are useless self-repetitions - what we call \"word salad\" - that exhaust the decoding budget without adding value. Interestingly, we observe that LRMs are self-aware when trapped in these loops: the hidden states of <\\n\\n> tokens trailing each reasoning chunk exhibit patterns that allow us to detect word salad behavior on-the-fly via a single-layer linear classifier. Once detected, a simple chop appended by a straightforward regeneration prompt yields substantial length savings with minimal quality loss. Our work offers WordSaladChopper (WSC) - a lightweight, turnkey component for LRM that is minimally invasive to its reasoning trajectory by only removing semantically redundant tokens. Given its low overhead, strong savings, and the lack of semantic value of word salad tokens, we believe it is not too far-fetched to argue that WSC - or a similar component - is a must-have for all LRM applications with user experience in mind. Our code is publicly available at https://github.com/wenyaxie023/WordSaladChopper.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00536v1",
+  "arxiv_id": "2511.00536v1",
+  "published": "2025-11-01T12:46:12Z",
+  "updated": "2025-11-01T12:46:12Z",
+  "authors": [
+    "Wenya Xie",
+    "Shaochen",
+    "Zhong",
+    "Hoang Anh Duy Le",
+    "Zhaozhuo Xu",
+    "Jianwen Xie",
+    "Zirui Liu"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00536v1"
+}

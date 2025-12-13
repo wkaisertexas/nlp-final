@@ -1,0 +1,26 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 4,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "De novo generation of functional terpene synthases using TpsGPT",
+  "abstract": "Terpene synthases (TPS) are a key family of enzymes responsible for generating the diverse terpene scaffolds that underpin many natural products, including front-line anticancer drugs such as Taxol. However, de novo TPS design through directed evolution is costly and slow. We introduce TpsGPT, a generative model for scalable TPS protein design, built by fine-tuning the protein language model ProtGPT2 on 79k TPS sequences mined from UniProt. TpsGPT generated de novo enzyme candidates in silico and we evaluated them using multiple validation metrics, including EnzymeExplorer classification, ESMFold structural confidence (pLDDT), sequence diversity, CLEAN classification, InterPro domain detection, and Foldseek structure alignment. From an initial pool of 28k generated sequences, we identified seven putative TPS enzymes that satisfied all validation criteria. Experimental validation confirmed TPS enzymatic activity in at least two of these sequences. Our results show that fine-tuning of a protein language model on a carefully curated, enzyme-class-specific dataset, combined with rigorous filtering, can enable the de novo generation of functional, evolutionarily distant enzymes.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08772v1",
+  "arxiv_id": "2512.08772v1",
+  "published": "2025-12-09T16:29:53Z",
+  "updated": "2025-12-09T16:29:53Z",
+  "authors": [
+    "Hamsini Ramanathan",
+    "Roman Bushuiev",
+    "Matouš Soldát",
+    "Jirí Kohout",
+    "Téo Hebra",
+    "Joshua David Smith",
+    "Josef Sivic",
+    "Tomáš Pluskal"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08772v1"
+}

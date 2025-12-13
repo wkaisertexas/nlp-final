@@ -1,0 +1,23 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 31,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "When Tables Leak: Attacking String Memorization in LLM-Based Tabular Data Generation",
+  "abstract": "Large Language Models (LLMs) have recently demonstrated remarkable performance in generating high-quality tabular synthetic data. In practice, two primary approaches have emerged for adapting LLMs to tabular data generation: (i) fine-tuning smaller models directly on tabular datasets, and (ii) prompting larger models with examples provided in context. In this work, we show that popular implementations from both regimes exhibit a tendency to compromise privacy by reproducing memorized patterns of numeric digits from their training data. To systematically analyze this risk, we introduce a simple No-box Membership Inference Attack (MIA) called LevAtt that assumes adversarial access to only the generated synthetic data and targets the string sequences of numeric digits in synthetic observations. Using this approach, our attack exposes substantial privacy leakage across a wide range of models and datasets, and in some cases, is even a perfect membership classifier on state-of-the-art models. Our findings highlight a unique privacy vulnerability of LLM-based synthetic data generation and the need for effective defenses. To this end, we propose two methods, including a novel sampling strategy that strategically perturbs digits during generation. Our evaluation demonstrates that this approach can defeat these attacks with minimal loss of fidelity and utility of the synthetic data.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08875v1",
+  "arxiv_id": "2512.08875v1",
+  "published": "2025-12-09T18:06:31Z",
+  "updated": "2025-12-09T18:06:31Z",
+  "authors": [
+    "Joshua Ward",
+    "Bochao Gu",
+    "Chi-Hua Wang",
+    "Guang Cheng"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08875v1"
+}

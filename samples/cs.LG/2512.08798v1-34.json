@@ -1,0 +1,24 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 34,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Can TabPFN Compete with GNNs for Node Classification via Graph Tabularization?",
+  "abstract": "Foundation models pretrained on large data have demonstrated remarkable zero-shot generalization capabilities across domains. Building on the success of TabPFN for tabular data and its recent extension to time series, we investigate whether graph node classification can be effectively reformulated as a tabular learning problem. We introduce TabPFN-GN, which transforms graph data into tabular features by extracting node attributes, structural properties, positional encodings, and optionally smoothed neighborhood features. This enables TabPFN to perform direct node classification without any graph-specific training or language model dependencies. Our experiments on 12 benchmark datasets reveal that TabPFN-GN achieves competitive performance with GNNs on homophilous graphs and consistently outperforms them on heterophilous graphs. These results demonstrate that principled feature engineering can bridge the gap between tabular and graph domains, providing a practical alternative to task-specific GNN training and LLM-dependent graph foundation models.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08798v1",
+  "arxiv_id": "2512.08798v1",
+  "published": "2025-12-09T16:51:30Z",
+  "updated": "2025-12-09T16:51:30Z",
+  "authors": [
+    "Jeongwhan Choi",
+    "Woosung Kang",
+    "Minseo Kim",
+    "Jongwoo Kim",
+    "Noseong Park"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08798v1"
+}

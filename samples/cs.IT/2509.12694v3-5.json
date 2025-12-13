@@ -1,0 +1,25 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 5,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Soft Graph Transformer for MIMO Detection",
+  "abstract": "We propose the Soft Graph Transformer (SGT), a soft-input-soft-output neural architecture designed for MIMO detection. While Maximum Likelihood (ML) detection achieves optimal accuracy, its exponential complexity makes it infeasible in large systems, and conventional message-passing algorithms rely on asymptotic assumptions that often fail in finite dimensions. Recent Transformer-based detectors show strong performance but typically overlook the MIMO factor graph structure and cannot exploit prior soft information. SGT addresses these limitations by combining self-attention, which encodes contextual dependencies within symbol and constraint subgraphs, with graph-aware cross-attention, which performs structured message passing across subgraphs. Its soft-input interface allows the integration of auxiliary priors, producing effective soft outputs while maintaining computational efficiency. Experiments demonstrate that SGT achieves near-ML performance and offers a flexible and interpretable framework for receiver systems that leverage soft priors.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12694v3",
+  "arxiv_id": "2509.12694v3",
+  "published": "2025-09-16T05:42:45Z",
+  "updated": "2025-10-17T06:57:20Z",
+  "authors": [
+    "Jiadong Hong",
+    "Lei Liu",
+    "Xinyu Bian",
+    "Wenjie Wang",
+    "Zhaoyang Zhang"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.IT",
+    "eess.SP"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12694v3"
+}

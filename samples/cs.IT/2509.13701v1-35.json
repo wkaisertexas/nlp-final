@@ -1,0 +1,23 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 35,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Clustering Strategies in Satellite-Aided Communications",
+  "abstract": "With the rapid advancement of next-generation satellite networks, addressing clustering tasks, user grouping, and efficient link management has become increasingly critical to optimize network performance and reduce interference. In this paper, we provide a comprehensive overview of modern clustering approaches based on machine learning and heuristic algorithms. The experimental results indicate that improved machine learning techniques and graph theory-based methods deliver significantly better performance and scalability than conventional clustering methods, such as the pure clustering algorithm examined in previous research. These advantages are especially evident in large-scale satellite network scenarios. Furthermore, the paper outlines potential research directions and discusses integrated, multi-dimensional solutions to enhance adaptability and efficiency in future satellite communication.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13701v1",
+  "arxiv_id": "2509.13701v1",
+  "published": "2025-09-17T05:09:16Z",
+  "updated": "2025-09-17T05:09:16Z",
+  "authors": [
+    "Tam Ninh Thi-Thanh",
+    "Nguyen Minh Quan",
+    "Do Son Tung",
+    "Trinh Van Chien",
+    "Hung Tran"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13701v1"
+}

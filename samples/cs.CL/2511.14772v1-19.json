@@ -1,0 +1,24 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 19,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Test-time Scaling of LLMs: A Survey from A Subproblem Structure Perspective",
+  "abstract": "With this paper, we survey techniques for improving the predictive accuracy of pretrained large language models by allocating additional compute at inference time. In categorizing test-time scaling methods, we place special emphasis on how a problem is decomposed into subproblems and on the topological organization of these subproblems whether sequential, parallel, or tree-structured. This perspective allows us to unify diverse approaches such as Chain-of-Thought, Branch-Solve-Merge, and Tree-of-Thought under a common lens. We further synthesize existing analyses of these techniques, highlighting their respective strengths and weaknesses, and conclude by outlining promising directions for future research",
+  "arxiv_url": "http://arxiv.org/abs/2511.14772v1",
+  "arxiv_id": "2511.14772v1",
+  "published": "2025-11-01T18:41:23Z",
+  "updated": "2025-11-01T18:41:23Z",
+  "authors": [
+    "Zhuoyi Yang",
+    "Xu Guo",
+    "Tong Zhang",
+    "Huijuan Xu",
+    "Boyang Li"
+  ],
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.14772v1"
+}

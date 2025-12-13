@@ -1,0 +1,24 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 13,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "pyBKT: An Accessible Python Library of Bayesian Knowledge Tracing Models",
+  "abstract": "Bayesian Knowledge Tracing, a model used for cognitive mastery estimation, has been a hallmark of adaptive learning research and an integral component of deployed intelligent tutoring systems (ITS). In this paper, we provide a brief history of knowledge tracing model research and introduce pyBKT, an accessible and computationally efficient library of model extensions from the literature. The library provides data generation, fitting, prediction, and cross-validation routines, as well as a simple to use data helper interface to ingest typical tutor log dataset formats. We evaluate the runtime with various dataset sizes and compare to past implementations. Additionally, we conduct sanity checks of the model using experiments with simulated data to evaluate the accuracy of its EM parameter learning and use real-world data to validate its predictions, comparing pyBKT's supported model variants with results from the papers in which they were originally introduced. The library is open source and open license for the purpose of making knowledge tracing more accessible to communities of research and practice and to facilitate progress in the field through easier replication of past approaches.",
+  "arxiv_url": "http://arxiv.org/abs/2105.00385v2",
+  "arxiv_id": "2105.00385v2",
+  "published": "2021-05-02T03:08:53Z",
+  "updated": "2021-05-29T04:20:30Z",
+  "authors": [
+    "Anirudhan Badrinath",
+    "Frederic Wang",
+    "Zachary Pardos"
+  ],
+  "categories": [
+    "cs.MS",
+    "cs.AI",
+    "cs.CY",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.00385v2"
+}

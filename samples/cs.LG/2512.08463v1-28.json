@@ -1,0 +1,23 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 28,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Using reinforcement learning to probe the role of feedback in skill acquisition",
+  "abstract": "Many high-performance human activities are executed with little or no external feedback: think of a figure skater landing a triple jump, a pitcher throwing a curveball for a strike, or a barista pouring latte art. To study the process of skill acquisition under fully controlled conditions, we bypass human subjects. Instead, we directly interface a generalist reinforcement learning agent with a spinning cylinder in a tabletop circulating water channel to maximize or minimize drag. This setup has several desirable properties. First, it is a physical system, with the rich interactions and complex dynamics that only the physical world has: the flow is highly chaotic and extremely difficult, if not impossible, to model or simulate accurately. Second, the objective -- drag minimization or maximization -- is easy to state and can be captured directly in the reward, yet good strategies are not obvious beforehand. Third, decades-old experimental studies provide recipes for simple, high-performance open-loop policies. Finally, the setup is inexpensive and far easier to reproduce than human studies. In our experiments we find that high-dimensional flow feedback lets the agent discover high-performance drag-control strategies with only minutes of real-world interaction. When we later replay the same action sequences without any feedback, we obtain almost identical performance. This shows that feedback, and in particular flow feedback, is not needed to execute the learned policy. Surprisingly, without flow feedback during training the agent fails to discover any well-performing policy in drag maximization, but still succeeds in drag minimization, albeit more slowly and less reliably. Our studies show that learning a high-performance skill can require richer information than executing it, and learning conditions can be kind or wicked depending solely on the goal, not on dynamics or policy complexity.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08463v1",
+  "arxiv_id": "2512.08463v1",
+  "published": "2025-12-09T10:37:42Z",
+  "updated": "2025-12-09T10:37:42Z",
+  "authors": [
+    "Antonio Terpin",
+    "Raffaello D'Andrea"
+  ],
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.RO",
+    "eess.SY"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08463v1"
+}

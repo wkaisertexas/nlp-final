@@ -1,0 +1,24 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 11,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "The Biased Oracle: Assessing LLMs' Understandability and Empathy in Medical Diagnoses",
+  "abstract": "Large language models (LLMs) show promise for supporting clinicians in diagnostic communication by generating explanations and guidance for patients. Yet their ability to produce outputs that are both understandable and empathetic remains uncertain. We evaluate two leading LLMs on medical diagnostic scenarios, assessing understandability using readability metrics as a proxy and empathy through LLM-as-a-Judge ratings compared to human evaluations. The results indicate that LLMs adapt explanations to socio-demographic variables and patient conditions. However, they also generate overly complex content and display biased affective empathy, leading to uneven accessibility and support. These patterns underscore the need for systematic calibration to ensure equitable patient communication. The code and data are released: https://github.com/Jeffateth/Biased_Oracle",
+  "arxiv_url": "http://arxiv.org/abs/2511.00924v1",
+  "arxiv_id": "2511.00924v1",
+  "published": "2025-11-02T13:01:07Z",
+  "updated": "2025-11-02T13:01:07Z",
+  "authors": [
+    "Jianzhou Yao",
+    "Shunchang Liu",
+    "Guillaume Drui",
+    "Rikard Pettersson",
+    "Alessandro Blasimme",
+    "Sara Kijewski"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00924v1"
+}

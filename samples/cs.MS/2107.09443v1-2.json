@@ -1,0 +1,33 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 2,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "NeuralPDE: Automating Physics-Informed Neural Networks (PINNs) with Error Approximations",
+  "abstract": "Physics-informed neural networks (PINNs) are an increasingly powerful way to solve partial differential equations, generate digital twins, and create neural surrogates of physical models. In this manuscript we detail the inner workings of NeuralPDE.jl and show how a formulation structured around numerical quadrature gives rise to new loss functions which allow for adaptivity towards bounded error tolerances. We describe the various ways one can use the tool, detailing mathematical techniques like using extended loss functions for parameter estimation and operator discovery, to help potential users adopt these PINN-based techniques into their workflow. We showcase how NeuralPDE uses a purely symbolic formulation so that all of the underlying training code is generated from an abstract formulation, and show how to make use of GPUs and solve systems of PDEs. Afterwards we give a detailed performance analysis which showcases the trade-off between training techniques on a large set of PDEs. We end by focusing on a complex multiphysics example, the Doyle-Fuller-Newman (DFN) Model, and showcase how this PDE can be formulated and solved with NeuralPDE. Together this manuscript is meant to be a detailed and approachable technical report to help potential users of the technique quickly get a sense of the real-world performance trade-offs and use cases of the PINN techniques.",
+  "arxiv_url": "http://arxiv.org/abs/2107.09443v1",
+  "arxiv_id": "2107.09443v1",
+  "published": "2021-07-19T12:38:31Z",
+  "updated": "2021-07-19T12:38:31Z",
+  "authors": [
+    "Kirill Zubov",
+    "Zoe McCarthy",
+    "Yingbo Ma",
+    "Francesco Calisto",
+    "Valerio Pagliarino",
+    "Simone Azeglio",
+    "Luca Bottero",
+    "Emmanuel Luján",
+    "Valentin Sulzer",
+    "Ashutosh Bharambe",
+    "Nand Vinchhi",
+    "Kaushik Balakrishnan",
+    "Devesh Upadhyay",
+    "Chris Rackauckas"
+  ],
+  "categories": [
+    "cs.MS",
+    "cs.SC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2107.09443v1"
+}

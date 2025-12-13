@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 28,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Uniquely-Decodable Coding for Zero-Error Network Function Computation",
+  "abstract": "We consider uniquely-decodable coding for zero-error network function computation, where in a directed acyclic graph, the single sink node is required to compute with zero error a target function multiple times, whose arguments are the information sources generated at a set of source nodes. We are interested in the computing capacity from the information theoretic point of view, which is defined as the infimum of the maximum expected number of bits transmitted on all the edges for computing the target function once on average. We first prove some new results on clique entropy, in particular, the substitution lemma of clique entropy for probabilistic graphs with a certain condition. With them, we prove a lower bound on the computing capacity associated with clique entropies of the induced characteristic graphs, where the obtained lower bound is applicable to arbitrary network topologies, arbitrary information sources, and arbitrary target functions. By refining the probability distribution of information sources, we further strictly improve the obtained lower bound. In addition, we compare uniquely-decodable network function-computing coding and fixed-length network function-computing coding, and show that the former indeed outperforms the latter in terms of the computing capacity. Therein, we provide a novel graph-theoretic explanation of the key parameter in the best known bound on the computing capacity for fixed-length network function-computing codes, which would be helpful to improve the existing results.",
+  "arxiv_url": "http://arxiv.org/abs/2509.10775v1",
+  "arxiv_id": "2509.10775v1",
+  "published": "2025-09-13T01:43:22Z",
+  "updated": "2025-09-13T01:43:22Z",
+  "authors": [
+    "Xuan Guang",
+    "Jihang Yang",
+    "Ruze Zhang"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.10775v1"
+}

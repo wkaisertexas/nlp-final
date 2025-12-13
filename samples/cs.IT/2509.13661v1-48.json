@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 48,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Uplink-Downlink Duality for Beamforming in Integrated Sensing and Communications",
+  "abstract": "This paper considers the beamforming and power optimization problem for a class of integrated sensing and communications (ISAC) problems that utilize the communication signals simultaneously for sensing. We formulate the problem of minimizing the Bayesian Cramér-Rao bound (BCRB) on the mean-squared error of estimating a vector of parameters, while satisfying downlink signal-to-interference-and-noise-ratio constraints for a set of communication users at the same time. The proposed optimization framework comprises two key new ingredients. First, we show that the BCRB minimization problem corresponds to maximizing beamforming power along certain sensing directions of interest. Second, the classical uplink-downlink duality for multiple-input multiple-output communications can be extended to the ISAC setting, but unlike the classical communication problem, the dual uplink problem for ISAC may entail negative noise power and needs to include an extra condition on the uplink beamformers. This new duality theory opens doors for an efficient iterative algorithm for optimizing power and beamformers for ISAC.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13661v1",
+  "arxiv_id": "2509.13661v1",
+  "published": "2025-09-17T03:28:42Z",
+  "updated": "2025-09-17T03:28:42Z",
+  "authors": [
+    "Kareem M. Attiah",
+    "Wei Yu"
+  ],
+  "categories": [
+    "cs.IT",
+    "eess.SP"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13661v1"
+}

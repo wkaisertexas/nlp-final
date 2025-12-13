@@ -1,0 +1,21 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 46,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Decentralized Trust for Space AI: Blockchain-Based Federated Learning Across Multi-Vendor LEO Satellite Networks",
+  "abstract": "The rise of space AI is reshaping government and industry through applications such as disaster detection, border surveillance, and climate monitoring, powered by massive data from commercial and governmental low Earth orbit (LEO) satellites. Federated satellite learning (FSL) enables joint model training without sharing raw data, but suffers from slow convergence due to intermittent connectivity and introduces critical trust challenges--where biased or falsified updates can arise across satellite constellations, including those injected through cyberattacks on inter-satellite or satellite-ground communication links. We propose OrbitChain, a blockchain-backed framework that empowers trustworthy multi-vendor collaboration in LEO networks. OrbitChain (i) offloads consensus to high-altitude platforms (HAPs) with greater computational capacity, (ii) ensures transparent, auditable provenance of model updates from different orbits owned by different vendors, and (iii) prevents manipulated or incomplete contributions from affecting global FSL model aggregation. Extensive simulations show that OrbitChain reduces computational and communication overhead while improving privacy, security, and global model accuracy. Its permissioned proof-of-authority ledger finalizes over 1000 blocks with sub-second latency (0.16,s, 0.26,s, 0.35,s for 1-of-5, 3-of-5, and 5-of-5 quorums). Moreover, OrbitChain reduces convergence time by up to 30 hours on real satellite datasets compared to single-vendor, demonstrating its effectiveness for real-time, multi-vendor learning. Our code is available at https://github.com/wsu-cyber-security-lab-ai/OrbitChain.git",
+  "arxiv_url": "http://arxiv.org/abs/2512.08882v1",
+  "arxiv_id": "2512.08882v1",
+  "published": "2025-12-09T18:16:34Z",
+  "updated": "2025-12-09T18:16:34Z",
+  "authors": [
+    "Mohamed Elmahallawy",
+    "Asma Jodeiri Akbarfam"
+  ],
+  "categories": [
+    "cs.CR",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08882v1"
+}

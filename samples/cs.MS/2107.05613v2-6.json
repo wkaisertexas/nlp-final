@@ -1,0 +1,22 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 6,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Parallel Element-based Algebraic Multigrid for H(curl) and H(div) Problems Using the ParELAG Library",
+  "abstract": "This paper presents the use of element-based algebraic multigrid (AMGe) hierarchies, implemented in the ParELAG (Parallel Element Agglomeration Algebraic Multigrid Upscaling and Solvers) library, to produce multilevel preconditioners and solvers for H(curl) and H(div) formulations. ParELAG constructs hierarchies of compatible nested spaces, forming an exact de Rham sequence on each level. This allows the application of hybrid smoothers on all levels and AMS (Auxiliary-space Maxwell Solver) or ADS (Auxiliary-space Divergence Solver) on the coarsest levels, obtaining complete multigrid cycles. Numerical results are presented, showing the parallel performance of the proposed methods. As a part of the exposition, this paper demonstrates some of the capabilities of ParELAG and outlines some of the components and procedures within the library.",
+  "arxiv_url": "http://arxiv.org/abs/2107.05613v2",
+  "arxiv_id": "2107.05613v2",
+  "published": "2021-07-12T17:48:29Z",
+  "updated": "2022-12-17T03:35:44Z",
+  "authors": [
+    "Delyan Z. Kalchev",
+    "Panayot S. Vassilevski",
+    "Umberto Villa"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2107.05613v2"
+}

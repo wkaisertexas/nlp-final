@@ -1,0 +1,24 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 12,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Web-based Structural Identifiability Analyzer",
+  "abstract": "Parameter identifiability describes whether, for a given differential model, one can determine parameter values from model equations. Knowing global or local identifiability properties allows construction of better practical experiments to identify parameters from experimental data. In this work, we present a web-based software tool that allows to answer specific identifiability queries. Concretely, our toolbox can determine identifiability of individual parameters of the model and also provide all functions of parameters that are identifiable (also called identifiable combinations) from single or multiple experiments. The program is freely available at https://maple.cloud/app/6509768948056064.",
+  "arxiv_url": "http://arxiv.org/abs/2106.15066v1",
+  "arxiv_id": "2106.15066v1",
+  "published": "2021-06-29T02:57:34Z",
+  "updated": "2021-06-29T02:57:34Z",
+  "authors": [
+    "Ilia Ilmer",
+    "Alexey Ovchinnikov",
+    "Gleb Pogudin"
+  ],
+  "categories": [
+    "cs.MS",
+    "cs.SC",
+    "eess.SY",
+    "q-bio.QM"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2106.15066v1"
+}

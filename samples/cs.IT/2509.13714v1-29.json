@@ -1,0 +1,22 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 29,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "LINC: An In-Network Coding Approach to Tame Packet Loss in Hybrid Wireless-Fiber Backbones",
+  "abstract": "The emergence of ultra-low latency applications, such as financial transactions, has driven the development of hybrid backbone networks that rely on fiber, satellite, and microwave links. Despite providing low latencies, these hybrid networks suffer from occasional environmental packet loss caused by poor weather, construction, and line of sight blockage. Paradoxically, today's hybrid backbones rely on conventional transport protocols that take packet loss to signal network congestion, as opposed to transient environmental obstacles. A common approach to address this challenge is to use network coding (NC) between the end hosts to recover from these occasional packet loss events. However, current NC proposals assume full access to the end-hosts' stack to perform end-to-end encoding/decoding operations. In this paper, we introduce LINC, a novel system that provides in-network NC capabilities to mitigate environmental packet loss events without requiring cooperation from the end hosts. LINC uses a systematic block coding approach on a link-by-link basis, encoding and decoding packets inside the network. We model the tradeoff in goodput between end-to-end retransmissions and redundant packets introduced by LINC, and propose an optimization formulation to determine the optimal choice of coding parameters. Our simulations on real-world backbone topologies demonstrate that LINC reduces the end-to-end latency by up to 18% by eliminating unnecessary retransmissions.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13714v1",
+  "arxiv_id": "2509.13714v1",
+  "published": "2025-09-17T05:57:17Z",
+  "updated": "2025-09-17T05:57:17Z",
+  "authors": [
+    "Benoit Pit-Claudel",
+    "Muriel Médard",
+    "Manya Ghobadi"
+  ],
+  "categories": [
+    "cs.NI",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13714v1"
+}

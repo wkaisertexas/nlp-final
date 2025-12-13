@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 9,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Deriving Moments in the Age of Gossip Process from Percolation",
+  "abstract": "This paper concerns fundamental identities in the study of age of information (AoI) in gossip networks. We recover known recursive identities for arbitrary kth moments of the age process based on the recent connection between AoI and first passage percolation. Apart from the connection to percolation, our proofs are more concise and can be followed using only elementary facts from probability. Our argument generalizes some techniques known in the statistical physics community, and we remark on connections to the Eden model.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13981v1",
+  "arxiv_id": "2509.13981v1",
+  "published": "2025-09-17T13:52:58Z",
+  "updated": "2025-09-17T13:52:58Z",
+  "authors": [
+    "Thomas Jacob Maranzatto",
+    "Sennur Ulukus"
+  ],
+  "categories": [
+    "cs.IT",
+    "math.PR"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13981v1"
+}

@@ -1,0 +1,19 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 46,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Evaluating DisCoCirc in Translation Tasks & its Limitations: A Comparative Study Between Bengali & English",
+  "abstract": "In [4], the authors present the DisCoCirc (Distributed Compositional Circuits) formalism for the English language, a grammar-based framework derived from the production rules that incorporates circuit-like representations in order to give a precise categorical theoretical structure to the language. In this paper, we extend this approach to develop a similar framework for Bengali and apply it to translation tasks between English and Bengali. A central focus of our work lies in reassessing the effectiveness of DisCoCirc in reducing language bureaucracy. Unlike the result suggested in [5], our findings indicate that although it works well for a large part of the language, it still faces limitations due to the structural variation of the two languages. We discuss the possible methods that might handle these shortcomings and show that, in practice, DisCoCirc still struggles even with relatively simple sentences. This divergence from prior claims not only highlights the framework's constraints in translation but also suggest scope for future improvement. Apart from our primary focus on English-Bengali translation, we also take a short detour to examine English conjunctions, following [1], showing a connection between conjunctions and Boolean logic.",
+  "arxiv_url": "http://arxiv.org/abs/2511.08601v1",
+  "arxiv_id": "2511.08601v1",
+  "published": "2025-11-02T01:45:35Z",
+  "updated": "2025-11-02T01:45:35Z",
+  "authors": [
+    "Nazmoon Falgunee Moon"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.08601v1"
+}

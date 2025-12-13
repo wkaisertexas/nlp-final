@@ -1,0 +1,23 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 5,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Forecasting Fails: Unveiling Evasion Attacks in Weather Prediction Models",
+  "abstract": "With the increasing reliance on AI models for weather forecasting, it is imperative to evaluate their vulnerability to adversarial perturbations. This work introduces Weather Adaptive Adversarial Perturbation Optimization (WAAPO), a novel framework for generating targeted adversarial perturbations that are both effective in manipulating forecasts and stealthy to avoid detection. WAAPO achieves this by incorporating constraints for channel sparsity, spatial localization, and smoothness, ensuring that perturbations remain physically realistic and imperceptible. Using the ERA5 dataset and FourCastNet (Pathak et al. 2022), we demonstrate WAAPO's ability to generate adversarial trajectories that align closely with predefined targets, even under constrained conditions. Our experiments highlight critical vulnerabilities in AI-driven forecasting models, where small perturbations to initial conditions can result in significant deviations in predicted weather patterns. These findings underscore the need for robust safeguards to protect against adversarial exploitation in operational forecasting systems.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08832v1",
+  "arxiv_id": "2512.08832v1",
+  "published": "2025-12-09T17:20:56Z",
+  "updated": "2025-12-09T17:20:56Z",
+  "authors": [
+    "Huzaifa Arif",
+    "Pin-Yu Chen",
+    "Alex Gittens",
+    "James Diffenderfer",
+    "Bhavya Kailkhura"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08832v1"
+}

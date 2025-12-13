@@ -1,0 +1,23 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 33,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Task inefficiency patterns for a wave equation solver",
+  "abstract": "The orchestration of complex algorithms demands high levels of automation to use modern hardware efficiently. Task-based programming with OpenMP 5.0 is a prominent candidate to accomplish this goal. We study OpenMP 5.0's tasking in the context of a wave equation solver (ExaHyPE) using three different architectures and runtimes. We describe several task-scheduling flaws present in currently available runtimes, demonstrate how they impact performance and show how to work around them. Finally, we propose extensions to the OpenMP standard.",
+  "arxiv_url": "http://arxiv.org/abs/2105.12739v2",
+  "arxiv_id": "2105.12739v2",
+  "published": "2021-05-26T18:00:01Z",
+  "updated": "2021-07-12T12:40:58Z",
+  "authors": [
+    "Holger Schulz",
+    "Gonzalo Brito Gadeschi",
+    "Oleksandr Rudyy",
+    "Tobias Weinzierl"
+  ],
+  "categories": [
+    "cs.DC",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.12739v2"
+}

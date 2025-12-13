@@ -1,0 +1,20 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 43,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "DS FedProxGrad: Asymptotic Stationarity Without Noise Floor in Fair Federated Learning",
+  "abstract": "Recent work \\cite{arifgroup} introduced Federated Proximal Gradient \\textbf{(\\texttt{FedProxGrad})} for solving non-convex composite optimization problems in group fair federated learning. However, the original analysis established convergence only to a \\textit{noise-dominated neighborhood of stationarity}, with explicit dependence on a variance-induced noise floor. In this work, we provide an improved asymptotic convergence analysis for a generalized \\texttt{FedProxGrad}-type analytical framework with inexact local proximal solutions and explicit fairness regularization. We call this extended analytical framework \\textbf{DS \\texttt{FedProxGrad}} (Decay Step Size \\texttt{FedProxGrad}). Under a Robbins-Monro step-size schedule \\cite{robbins1951stochastic} and a mild decay condition on local inexactness, we prove that $\\liminf_{r\\to\\infty} \\mathbb{E}[\\|\\nabla F(\\mathbf{x}^r)\\|^2] = 0$, i.e., the algorithm is asymptotically stationary and the convergence rate does not depend on a variance-induced noise floor.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08671v3",
+  "arxiv_id": "2512.08671v3",
+  "published": "2025-12-09T14:55:21Z",
+  "updated": "2025-12-11T02:35:40Z",
+  "authors": [
+    "Huzaifa Arif"
+  ],
+  "categories": [
+    "cs.LG",
+    "stat.ML"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08671v3"
+}

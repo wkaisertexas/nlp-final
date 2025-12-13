@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 43,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Sharp mean-field analysis of permutation mixtures and permutation-invariant decisions",
+  "abstract": "We develop sharp bounds on the statistical distance between high-dimensional permutation mixtures and their i.i.d. counterparts. Our approach establishes a new geometric link between the spectrum of a complex channel overlap matrix and the information geometry of the channel, yielding tight dimension-independent bounds that close gaps left by previous work. Within this geometric framework, we also derive dimension-dependent bounds that uncover phase transitions in dimensionality for Gaussian and Poisson families. Applied to compound decision problems, this refined control of permutation mixtures enables sharper mean-field analyses of permutation-invariant decision rules, yielding strong non-asymptotic equivalence results between two notions of compound regret in Gaussian and Poisson models.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12584v1",
+  "arxiv_id": "2509.12584v1",
+  "published": "2025-09-16T02:22:47Z",
+  "updated": "2025-09-16T02:22:47Z",
+  "authors": [
+    "Yiguo Liang",
+    "Yanjun Han"
+  ],
+  "categories": [
+    "math.ST",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12584v1"
+}

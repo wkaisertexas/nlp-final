@@ -1,0 +1,26 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 28,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "G2: Guided Generation for Enhanced Output Diversity in LLMs",
+  "abstract": "Large Language Models (LLMs) have demonstrated exceptional performance across diverse natural language processing tasks. However, these models exhibit a critical limitation in output diversity, often generating highly similar content across multiple attempts. This limitation significantly affects tasks requiring diverse outputs, from creative writing to reasoning. Existing solutions, like temperature scaling, enhance diversity by modifying probability distributions but compromise output quality. We propose Guide-to-Generation (G2), a training-free plug-and-play method that enhances output diversity while preserving generation quality. G2 employs a base generator alongside dual Guides, which guide the generation process through decoding-based interventions to encourage more diverse outputs conditioned on the original query. Comprehensive experiments demonstrate that G2 effectively improves output diversity while maintaining an optimal balance between diversity and quality.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00432v1",
+  "arxiv_id": "2511.00432v1",
+  "published": "2025-11-01T07:13:28Z",
+  "updated": "2025-11-01T07:13:28Z",
+  "authors": [
+    "Zhiwen Ruan",
+    "Yixia Li",
+    "Yefeng Liu",
+    "Yun Chen",
+    "Weihua Luo",
+    "Peng Li",
+    "Yang Liu",
+    "Guanhua Chen"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00432v1"
+}

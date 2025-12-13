@@ -1,0 +1,24 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 43,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Linear Algebra Problems Solved by Using Damped Dynamical Systems on the Stiefel Manifold",
+  "abstract": "We develop a new method for solving minimization problems on the Stiefel Manifold using damped dynamical systems. The constraints are satisfied in the limit by an additional damped dynamical system. The method is illustrated by numerical experiments and compared to a state-of-the-art conjugate gradient method.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10535v1",
+  "arxiv_id": "2510.10535v1",
+  "published": "2025-10-12T10:35:29Z",
+  "updated": "2025-10-12T10:35:29Z",
+  "authors": [
+    "M Gulliksson",
+    "A Oleynik",
+    "M Ogren",
+    "R Bakhshandeh-Chamazkoti"
+  ],
+  "categories": [
+    "math.OC",
+    "math.DS",
+    "math.NA"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10535v1"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 47,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Hadamard-Lévy theorems for maps taking values in a finite dimensional space",
+  "abstract": "We propose global surjectivity theorems of differentiable maps based on second order conditions. Using the homotopy continuation method, we demonstrate that, for a $C^2$ differentiable map from a Hilbert space to a finite-dimensional Euclidean space, when its second-order differential has uniform upper and lower bounds, it has a global path-lifting property in the presence of singularities. This is then applied to the nonlinear motion planning problem, establishing in some cases the well-posedness of the continuation method despite critical values of the endpoint maps.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11206v1",
+  "arxiv_id": "2510.11206v1",
+  "published": "2025-10-13T09:42:28Z",
+  "updated": "2025-10-13T09:42:28Z",
+  "authors": [
+    "Yacine Chitour",
+    "Zhengping Ji",
+    "Emmanuel Trélat"
+  ],
+  "categories": [
+    "math.CA",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11206v1"
+}

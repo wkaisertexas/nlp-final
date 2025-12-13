@@ -1,0 +1,27 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 49,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Do Depth-Grown Models Overcome the Curse of Depth? An In-Depth Analysis",
+  "abstract": "Gradually growing the depth of Transformers during training can not only reduce training cost but also lead to improved reasoning performance, as shown by MIDAS (Saunshi et al., 2024). Thus far, however, a mechanistic understanding of these gains has been missing. In this work, we establish a connection to recent work showing that layers in the second half of non-grown, pre-layernorm Transformers contribute much less to the final output distribution than those in the first half - also known as the Curse of Depth (Sun et al., 2025, Csordás et al., 2025). Using depth-wise analyses, we demonstrate that growth via gradual middle stacking yields more effective utilization of model depth, alters the residual stream structure, and facilitates the formation of permutable computational blocks. In addition, we propose a lightweight modification of MIDAS that yields further improvements in downstream reasoning benchmarks. Overall, this work highlights how the gradual growth of model depth can lead to the formation of distinct computational circuits and overcome the limited depth utilization seen in standard non-grown models.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08819v1",
+  "arxiv_id": "2512.08819v1",
+  "published": "2025-12-09T17:12:04Z",
+  "updated": "2025-12-09T17:12:04Z",
+  "authors": [
+    "Ferdinand Kapl",
+    "Emmanouil Angelis",
+    "Tobias Höppe",
+    "Kaitlin Maile",
+    "Johannes von Oswald",
+    "Nino Scherrer",
+    "Stefan Bauer"
+  ],
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08819v1"
+}

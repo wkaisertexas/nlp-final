@@ -1,0 +1,22 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 26,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "On Spatial-Provenance Recovery in Wireless Networks with Relaxed-Privacy Constraints",
+  "abstract": "In Vehicle-to-Everything (V2X) networks with multi-hop communication, Road Side Units (RSUs) intend to gather location data from the vehicles to offer various location-based services. Although vehicles use the Global Positioning System (GPS) for navigation, they may refrain from sharing their exact GPS coordinates to the RSUs due to privacy considerations. Thus, to address the localization expectations of the RSUs and the privacy concerns of the vehicles, we introduce a relaxed-privacy model wherein the vehicles share their partial location information in order to avail the location-based services. To implement this notion of relaxed-privacy, we propose a low-latency protocol for spatial-provenance recovery, wherein vehicles use correlated linear Bloom filters to embed their position information. Our proposed spatial-provenance recovery process takes into account the resolution of localization, the underlying ad hoc protocol, and the coverage range of the wireless technology used by the vehicles. Through a rigorous theoretical analysis, we present extensive analysis on the underlying trade-off between relaxed-privacy and the communication-overhead of the protocol. Finally, using a wireless testbed, we show that our proposed method requires a few bits in the packet header to provide security features such as localizing a low-power jammer executing a denial-of-service attack.",
+  "arxiv_url": "http://arxiv.org/abs/2509.11761v1",
+  "arxiv_id": "2509.11761v1",
+  "published": "2025-09-15T10:28:52Z",
+  "updated": "2025-09-15T10:28:52Z",
+  "authors": [
+    "Manish Bansal",
+    "Pramsu Shrivastava",
+    "J. Harshan"
+  ],
+  "categories": [
+    "cs.CR",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.11761v1"
+}

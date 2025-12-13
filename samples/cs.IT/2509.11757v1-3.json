@@ -1,0 +1,20 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 3,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Permutation decoding of first-order Generalized Reed-Muller codes",
+  "abstract": "In [4] we describe a variation of the classical permutation decoding algorithm that can be applied to any binary affine-invariant code; in particular, it can be applied to first-order Reed-Muller codes successfully. In this paper we study how to implement it for the family of first-order Generalized Reed-Muller codes. Then, we give examples which show that we improve the number of errors we can correct in comparison with the known results for this family of codes. Finally, we deal, from a probabilistic point of view, with the problem of determining when the algorithm only needs to use a smaller PD-like set.",
+  "arxiv_url": "http://arxiv.org/abs/2509.11757v1",
+  "arxiv_id": "2509.11757v1",
+  "published": "2025-09-15T10:21:25Z",
+  "updated": "2025-09-15T10:21:25Z",
+  "authors": [
+    "José Joaquín Bernal",
+    "Juan Jacobo Simón"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.11757v1"
+}

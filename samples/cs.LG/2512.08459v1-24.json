@@ -1,0 +1,31 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 24,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Biothreat Benchmark Generation Framework for Evaluating Frontier AI Models III: Implementing the Bacterial Biothreat Benchmark (B3) Dataset",
+  "abstract": "The potential for rapidly-evolving frontier artificial intelligence (AI) models, especially large language models (LLMs), to facilitate bioterrorism or access to biological weapons has generated significant policy, academic, and public concern. Both model developers and policymakers seek to quantify and mitigate any risk, with an important element of such efforts being the development of model benchmarks that can assess the biosecurity risk posed by a particular model. This paper discusses the pilot implementation of the Bacterial Biothreat Benchmark (B3) dataset. It is the third in a series of three papers describing an overall Biothreat Benchmark Generation (BBG) framework, with previous papers detailing the development of the B3 dataset. The pilot involved running the benchmarks through a sample frontier AI model, followed by human evaluation of model responses, and an applied risk analysis of the results along several dimensions. Overall, the pilot demonstrated that the B3 dataset offers a viable, nuanced method for rapidly assessing the biosecurity risk posed by a LLM, identifying the key sources of that risk and providing guidance for priority areas of mitigation priority.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08459v1",
+  "arxiv_id": "2512.08459v1",
+  "published": "2025-12-09T10:31:02Z",
+  "updated": "2025-12-09T10:31:02Z",
+  "authors": [
+    "Gary Ackerman",
+    "Theodore Wilson",
+    "Zachary Kallenborn",
+    "Olivia Shoemaker",
+    "Anna Wetzel",
+    "Hayley Peterson",
+    "Abigail Danfora",
+    "Jenna LaTourette",
+    "Brandon Behlendorf",
+    "Douglas Clifford"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CY",
+    "cs.ET"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08459v1"
+}

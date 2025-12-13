@@ -1,0 +1,25 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 38,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Successive Fixing for Large-Scale SCUC Using First-Order Methods",
+  "abstract": "Security-Constrained Unit Commitment is a fundamental optimization problem in power systems operations. The primary computational bottleneck arises from the need to solve large-scale Linear Programming (LP) relaxations within branch-and-cut. Conventional simplex and barrier methods become computationally prohibitive at this scale due to their reliance on expensive matrix factorizations. While matrix-free first-order methods present a promising alternative, their tendency to converge to non-vertex solutions renders them incompatible with standard branch-and-cut procedures. To bridge this gap, we propose a successive fixing framework that leverages a customized GPU-accelerated first-order LP solver to guide a logic-driven variable-fixing strategy. Each iteration produces a reduced Mixed-Integer Linear Programming (MILP) problem, which is subsequently tightened via presolving. This iterative cycle of relaxation, fixing, and presolving progressively reduces problem complexity, producing a highly tractable final MILP model. When evaluated on public benchmarks exceeding 13,000 buses, our approach achieves a tenfold speedup over state-of-the-art methods without compromising solution quality.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10891v1",
+  "arxiv_id": "2510.10891v1",
+  "published": "2025-10-13T01:39:08Z",
+  "updated": "2025-10-13T01:39:08Z",
+  "authors": [
+    "Jinxin Xiong",
+    "Yanting Huang",
+    "Yingxiao Wang",
+    "Linxin Yang",
+    "Jianghua Wu",
+    "Shunbo Lei",
+    "Akang Wang"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10891v1"
+}

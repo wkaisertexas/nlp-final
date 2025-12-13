@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 50,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Quantum Alternating Direction Method of Multipliers for Semidefinite Programming",
+  "abstract": "Semidefinite programming (SDP) is a fundamental convex optimization problem with wide-ranging applications. However, solving large-scale instances remains computationally challenging due to the high cost of solving linear systems and performing eigenvalue decompositions. In this paper, we present a quantum alternating direction method of multipliers (QADMM) for SDPs, building on recent advances in quantum computing. An inexact ADMM framework is developed, which tolerates errors in the iterates arising from block-encoding approximation and quantum measurement. Within this robust scheme, we design a polynomial proximal operator to address the semidefinite conic constraints and apply the quantum singular value transformation to accelerate the most costly projection updates. We prove that the scheme converges to an $ε$-optimal solution of the SDP problem under the strong duality assumption. A detailed complexity analysis shows that the QADMM algorithm achieves favorable scaling with respect to dimension compared to the classical ADMM algorithm and quantum interior point methods, highlighting its potential for solving large-scale SDPs.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10056v3",
+  "arxiv_id": "2510.10056v3",
+  "published": "2025-10-11T06:44:33Z",
+  "updated": "2025-12-04T12:40:44Z",
+  "authors": [
+    "Hantao Nie",
+    "Dong An",
+    "Zaiwen Wen"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10056v3"
+}

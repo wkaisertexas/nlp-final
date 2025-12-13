@@ -1,0 +1,24 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 31,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Experimental Evaluation of Multiprecision Strategies for GMRES on GPUs",
+  "abstract": "Support for lower precision computation is becoming more common in accelerator hardware due to lower power usage, reduced data movement and increased computational performance. However, computational science and engineering (CSE) problems require double precision accuracy in several domains. This conflict between hardware trends and application needs has resulted in a need for multiprecision strategies at the linear algebra algorithms level if we want to exploit the hardware to its full potential while meeting the accuracy requirements. In this paper, we focus on preconditioned sparse iterative linear solvers, a key kernel in several CSE applications. We present a study of multiprecision strategies for accelerating this kernel on GPUs. We seek the best methods for incorporating multiple precisions into the GMRES linear solver; these include iterative refinement and parallelizable preconditioners. Our work presents strategies to determine when multiprecision GMRES will be effective and to choose parameters for a multiprecision iterative refinement solver to achieve better performance. We use an implementation that is based on the Trilinos library and employs Kokkos Kernels for performance portability of linear algebra kernels. Performance results demonstrate the promise of multiprecision approaches and demonstrate even further improvements are possible by optimizing low-level kernels.",
+  "arxiv_url": "http://arxiv.org/abs/2105.07544v1",
+  "arxiv_id": "2105.07544v1",
+  "published": "2021-05-16T23:22:02Z",
+  "updated": "2021-05-16T23:22:02Z",
+  "authors": [
+    "Jennifer A. Loe",
+    "Christian A. Glusa",
+    "Ichitaro Yamazaki",
+    "Erik G. Boman",
+    "Sivasankaran Rajamanickam"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.07544v1"
+}

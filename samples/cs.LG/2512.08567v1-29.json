@@ -1,0 +1,23 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 29,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "A Hybrid Model for Stock Market Forecasting: Integrating News Sentiment and Time Series Data with Graph Neural Networks",
+  "abstract": "Stock market prediction is a long-standing challenge in finance, as accurate forecasts support informed investment decisions. Traditional models rely mainly on historical prices, but recent work shows that financial news can provide useful external signals. This paper investigates a multimodal approach that integrates companies' news articles with their historical stock data to improve prediction performance. We compare a Graph Neural Network (GNN) model with a baseline LSTM model. Historical data for each company is encoded using an LSTM, while news titles are embedded with a language model. These embeddings form nodes in a heterogeneous graph, and GraphSAGE is used to capture interactions between articles, companies, and industries. We evaluate two targets: a binary direction-of-change label and a significance-based label. Experiments on the US equities and Bloomberg datasets show that the GNN outperforms the LSTM baseline, achieving 53% accuracy on the first target and a 4% precision gain on the second. Results also indicate that companies with more associated news yield higher prediction accuracy. Moreover, headlines contain stronger predictive signals than full articles, suggesting that concise news summaries play an important role in short-term market reactions.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08567v1",
+  "arxiv_id": "2512.08567v1",
+  "published": "2025-12-09T13:05:54Z",
+  "updated": "2025-12-09T13:05:54Z",
+  "authors": [
+    "Nader Sadek",
+    "Mirette Moawad",
+    "Christina Naguib",
+    "Mariam Elzahaby"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08567v1"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 49,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Recovery Performance of PhaseLift for Phase Retrieval from Coded Diffraction Patterns",
+  "abstract": "The PhaseLift algorithm is an effective convex method for solving the phase retrieval problem from Fourier measurements with coded diffraction patterns (CDP). While exact reconstruction guarantees are well-established in the noiseless case, the stability of recovery under noise remains less well understood. In particular, when the measurements are corrupted by an additive noise vector $\\vw \\in \\R^m$, existing recovery bounds scale on the order of $\\norm{\\vw}$, which is conjectured to be suboptimal. More recently, Soltanolkotabi conjectured that the optimal PhaseLift recovery bound should scale with the average noise magnitude, that is, on the order of $\\norm{\\vw}/\\sqrt m$. However, establishing this theoretically is considerably more challenging and has remained an open problem. In this paper, we focus on this conjecture and prove that under adversarial noise, the recovery error of PhaseLift is bounded by $O\\xkh{ \\sqrt{\\frac{\\norm{\\vw}\\log n }{\\sqrt m}}}\\norm{\\vx_0}$. Here, $\\vx_0 \\in \\C^n$ is the signals we aim to recover. Moreover, for mean-zero sub-Gaussian noise vector $\\vw \\in \\R^m$, a upper error bound and its corresponding minimax lower bound are also provided. Our results represent a significant step toward Soltanolkotabi's conjecture, offering new insights into the stability of PhaseLift under noisy CDP measurements.",
+  "arxiv_url": "http://arxiv.org/abs/2509.10300v2",
+  "arxiv_id": "2509.10300v2",
+  "published": "2025-09-12T14:39:38Z",
+  "updated": "2025-10-13T03:10:00Z",
+  "authors": [
+    "Meng Huang",
+    "Jinming Wen",
+    "Ran Zhang"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.10300v2"
+}

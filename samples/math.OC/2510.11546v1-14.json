@@ -1,0 +1,25 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 14,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Efficient Group Lasso Regularized Rank Regression with Data-Driven Parameter Determination",
+  "abstract": "High-dimensional regression often suffers from heavy-tailed noise and outliers, which can severely undermine the reliability of least-squares based methods. To improve robustness, we adopt a non-smooth Wilcoxon score based rank objective and incorporate structured group sparsity regularization, a natural generalization of the lasso, yielding a group lasso regularized rank regression method. By extending the tuning-free parameter selection scheme originally developed for the lasso, we introduce a data-driven, simulation-based tuning rule and further establish a finite-sample error bound for the resulting estimator. On the computational side, we develop a proximal augmented Lagrangian method for solving the associated optimization problem, which eliminates the singularity issues encountered in existing methods, thereby enabling efficient semismooth Newton updates for the subproblems. Extensive numerical experiments demonstrate the robustness and effectiveness of our proposed estimator against alternatives, and showcase the scalability of the algorithm across both simulated and real-data settings.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11546v1",
+  "arxiv_id": "2510.11546v1",
+  "published": "2025-10-13T15:45:58Z",
+  "updated": "2025-10-13T15:45:58Z",
+  "authors": [
+    "Meixia Lin",
+    "Meijiao Shi",
+    "Yunhai Xiao",
+    "Qian Zhang"
+  ],
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "math.OC",
+    "math.ST"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11546v1"
+}

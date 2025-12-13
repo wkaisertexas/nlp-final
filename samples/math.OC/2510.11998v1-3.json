@@ -1,0 +1,20 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 3,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Distributed Stochastic Model Predictive Control with Temporal Aggregation for the Joint Dispatch of Cascaded Hydropower and Renewables",
+  "abstract": "This paper addresses the real-time energy dispatch of a hybrid system comprising cascaded hydropower plants, wind, and solar units, jointly participating in the day-ahead energy market under inflow, renewable generation, and price uncertainties. Traditional scenario-based stochastic model predictive control (MPC) faces severe computational bottlenecks due to the complexity arising from the temporal, asset, and scenario dimensions of this control problem. To address this, we propose a novel control scheme that combines time series aggregation (TSA) with distributed stochastic MPC. TSA is applied exclusively to the tail of the MPC prediction horizon to preserve real-time accuracy, while distributed optimization enables decomposition across assets and scenarios. Notably, the controller offers a formal performance guarantee through theoretically validated bounds on its approximation error. Simulations on a real-world case study confirm the controller's effectiveness, achieving a 42% reduction in execution time compared to centralized full-scale MPC.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11998v1",
+  "arxiv_id": "2510.11998v1",
+  "published": "2025-10-13T22:52:58Z",
+  "updated": "2025-10-13T22:52:58Z",
+  "authors": [
+    "Luca Santosuosso",
+    "Sonja Wogrin"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11998v1"
+}

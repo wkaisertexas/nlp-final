@@ -1,0 +1,23 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 37,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "On Finite-Blocklength Noisy Classical-Quantum Channel Coding With Amplitude Damping Errors",
+  "abstract": "We investigate practical finite-blocklength classical-quantum channel coding over the quantum amplitude damping channel (ADC), aiming to transmit classical information reliably through quantum outputs. Our findings indicate that for any finite blocklength, a naive (uncoded) approach fails to offer any advantage over the ADC. Instead, sophisticated encoding strategies that leverage both classical error-correcting codes and quantum input states are crucial for realizing quantum performance gains at finite blocklengths.",
+  "arxiv_url": "http://arxiv.org/abs/2509.14852v1",
+  "arxiv_id": "2509.14852v1",
+  "published": "2025-09-18T11:16:29Z",
+  "updated": "2025-09-18T11:16:29Z",
+  "authors": [
+    "Tamás Havas",
+    "Hsuan-Yin Lin",
+    "Eirik Rosnes",
+    "Ching-Yi Lai"
+  ],
+  "categories": [
+    "cs.IT",
+    "quant-ph"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.14852v1"
+}

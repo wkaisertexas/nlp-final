@@ -1,0 +1,28 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 44,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "kEDM: A Performance-portable Implementation of Empirical Dynamic Modeling using Kokkos",
+  "abstract": "Empirical Dynamic Modeling (EDM) is a state-of-the-art non-linear time-series analysis framework. Despite its wide applicability, EDM was not scalable to large datasets due to its expensive computational cost. To overcome this obstacle, researchers have attempted and succeeded in accelerating EDM from both algorithmic and implementational aspects. In previous work, we developed a massively parallel implementation of EDM targeting HPC systems (mpEDM). However, mpEDM maintains different backends for different architectures. This design becomes a burden in the increasingly diversifying HPC systems, when porting to new hardware. In this paper, we design and develop a performance-portable implementation of EDM based on the Kokkos performance portability framework (kEDM), which runs on both CPUs and GPUs while based on a single codebase. Furthermore, we optimize individual kernels specifically for EDM computation, and use real-world datasets to demonstrate up to $5.5\\times$ speedup compared to mpEDM in convergent cross mapping computation.",
+  "arxiv_url": "http://arxiv.org/abs/2105.12301v1",
+  "arxiv_id": "2105.12301v1",
+  "published": "2021-05-26T02:21:55Z",
+  "updated": "2021-05-26T02:21:55Z",
+  "authors": [
+    "Keichi Takahashi",
+    "Wassapon Watanakeesuntorn",
+    "Kohei Ichikawa",
+    "Joseph Park",
+    "Ryousei Takano",
+    "Jason Haga",
+    "George Sugihara",
+    "Gerald M. Pao"
+  ],
+  "categories": [
+    "cs.DC",
+    "cs.MS",
+    "cs.PF"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.12301v1"
+}

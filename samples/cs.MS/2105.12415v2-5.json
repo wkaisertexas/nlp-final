@@ -1,0 +1,21 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 5,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "A multiresolution Discrete Element Method for triangulated objects with implicit timestepping",
+  "abstract": "Simulations of many rigid bodies colliding with each other sometimes yield particularly interesting results if the colliding objects differ significantly in size and are non-spherical. The most expensive part within such a simulation code is the collision detection. We propose a family of novel multiscale collision detection algorithms that can be applied to triangulated objects within explicit and implicit time stepping methods. They are well-suited to handle objects that cannot be represented by analytical shapes or assemblies of analytical objects. Inspired by multigrid methods and adaptive mesh refinement, we determine collision points iteratively over a resolution hierarchy, and combine a functional minimisation plus penalty parameters with the actual comparision-based geometric distance calculation. Coarse surrogate geometry representations identify \"no collision\" scenarios early on and otherwise yield an educated guess which triangle subsets of the next finer level potentially yield collisions. They prune the search tree, and furthermore feed conservative contact force estimates into the iterative solve behind an implicit time stepping. Implicit time stepping and non-analytical shapes often yield prohibitive high compute cost for rigid body simulations. Our approach reduces these cost algorithmically by one to two orders of magnitude. It also exhibits high vectorisation efficiency due to its iterative nature.",
+  "arxiv_url": "http://arxiv.org/abs/2105.12415v2",
+  "arxiv_id": "2105.12415v2",
+  "published": "2021-05-26T09:11:33Z",
+  "updated": "2022-03-09T09:28:32Z",
+  "authors": [
+    "Peter J. Noble",
+    "Tobias Weinzierl"
+  ],
+  "categories": [
+    "cs.CG",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.12415v2"
+}

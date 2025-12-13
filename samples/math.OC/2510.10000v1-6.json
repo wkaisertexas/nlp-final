@@ -1,0 +1,24 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 6,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Tight Robustness Certificates and Wasserstein Distributional Attacks for Deep Neural Networks",
+  "abstract": "Wasserstein distributionally robust optimization (WDRO) provides a framework for adversarial robustness, yet existing methods based on global Lipschitz continuity or strong duality often yield loose upper bounds or require prohibitive computation. In this work, we address these limitations by introducing a primal approach and adopting a notion of exact Lipschitz certificate to tighten this upper bound of WDRO. In addition, we propose a novel Wasserstein distributional attack (WDA) that directly constructs a candidate for the worst-case distribution. Compared to existing point-wise attack and its variants, our WDA offers greater flexibility in the number and location of attack points. In particular, by leveraging the piecewise-affine structure of ReLU networks on their activation cells, our approach results in an exact tractable characterization of the corresponding WDRO problem. Extensive evaluations demonstrate that our method achieves competitive robust accuracy against state-of-the-art baselines while offering tighter certificates than existing methods. Our code is available at https://github.com/OLab-Repo/WDA",
+  "arxiv_url": "http://arxiv.org/abs/2510.10000v1",
+  "arxiv_id": "2510.10000v1",
+  "published": "2025-10-11T03:59:31Z",
+  "updated": "2025-10-11T03:59:31Z",
+  "authors": [
+    "Bach C. Le",
+    "Tung V. Dao",
+    "Binh T. Nguyen",
+    "Hong T. M. Chu"
+  ],
+  "categories": [
+    "cs.LG",
+    "math.OC",
+    "stat.ML"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10000v1"
+}

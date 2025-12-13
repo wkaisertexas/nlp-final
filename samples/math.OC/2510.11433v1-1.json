@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 1,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Variational Analysis in Spectral Decomposition Systems",
+  "abstract": "This work is concerned with variational analysis of so-called spectral functions and spectral sets of matrices that only depend on eigenvalues of the matrix. Based on our previous work [H. T. Bùi, M. N. Bùi, and C. Clason, Convex analysis in spectral decomposition systems, arXiv 2503.14981] on convex analysis of such functions, we consider the question in the abstract framework of spectral decomposition systems, which covers a wide range of previously studied settings, including eigenvalue decomposition of Hermitian matrices and singular value decomposition of rectangular matrices, and allows deriving new results in more general settings such as normal decomposition systems and signed singular value decompositions. The main results characterize Fréchet and limiting normal cones to spectral sets as well as Fréchet, limiting, and Clarke subdifferentials of spectral functions in terms of the reduced functions. For the latter, we also characterize Fréchet differentiability. Finally, we obtain a generalization of Lidskiĭ's theorem on the spectrum of additive perturbations of Hermitian matrices to arbitrary spectral decomposition systems.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11433v1",
+  "arxiv_id": "2510.11433v1",
+  "published": "2025-10-13T14:05:11Z",
+  "updated": "2025-10-13T14:05:11Z",
+  "authors": [
+    "Hòa T. Bùi",
+    "Minh N. Bùi",
+    "Christian Clason"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11433v1"
+}

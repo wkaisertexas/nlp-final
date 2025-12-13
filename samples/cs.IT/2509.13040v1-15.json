@@ -1,0 +1,22 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 15,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Linear Complexity Computation of Code Distance and Minimum Size of Trapping Sets for LDPC Codes with Bounded Treewidth",
+  "abstract": "It is well known that, given \\(b\\ge 0\\), finding an $(a,b)$-trapping set with the minimum \\(a\\) in a binary linear code is NP-hard. In this paper, we demonstrate that this problem can be solved with linear complexity with respect to the code length for codes with bounded treewidth. Furthermore, suppose a tree decomposition corresponding to the treewidth of the binary linear code is known. In that case, we also provide a specific algorithm to compute the minimum \\(a\\) and the number of the corresponding \\((a, b)\\)-trapping sets for a given \\(b\\) with linear complexity. Simulation experiments are presented to verify the correctness of the proposed algorithm.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13040v1",
+  "arxiv_id": "2509.13040v1",
+  "published": "2025-09-16T12:57:01Z",
+  "updated": "2025-09-16T12:57:01Z",
+  "authors": [
+    "Qingqing Peng",
+    "Ke Liu",
+    "Guiying Yan",
+    "Guanghui Wang"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13040v1"
+}

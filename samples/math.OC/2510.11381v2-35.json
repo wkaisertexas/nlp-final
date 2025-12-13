@@ -1,0 +1,20 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 35,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Optimal Control of a Bioeconomic Crop-Energy System with Energy Reinvestment",
+  "abstract": "We develop an optimal control model for allocating agricultural crop residues between bioenergy production and soil fertility restoration. The system captures a novel circular feedback: a fraction of cumulative energy output is reinvested into soil productivity, linking energy use with ecological regeneration. The dynamics are governed by a nonlinear three-state system describing soil fertility, residue biomass, and accumulated energy, with a single control representing the proportion of biomass diverted to energy. The objective is to maximize a discounted net benefit that accounts for energy revenue, soil value, and operational costs. We apply the Pontryagin Maximum Principle in current-value form to derive necessary optimality conditions and characterize the structure of optimal controls. Numerical simulations based on direct optimization reveal interior and switching regimes, and show how planning horizon and reinvestment efficiency influence optimal strategies. The results highlight the strategic role of energy reinvestment in achieving sustainable residue management.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11381v2",
+  "arxiv_id": "2510.11381v2",
+  "published": "2025-10-13T13:23:10Z",
+  "updated": "2025-11-13T16:09:45Z",
+  "authors": [
+    "Othman Cherkaoui Dekkaki"
+  ],
+  "categories": [
+    "math.OC",
+    "math.DS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11381v2"
+}

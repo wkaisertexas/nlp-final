@@ -1,0 +1,27 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 17,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Paradiseo: From a Modular Framework for Evolutionary Computation to the Automated Design of Metaheuristics ---22 Years of Paradiseo---",
+  "abstract": "The success of metaheuristic optimization methods has led to the development of a large variety of algorithm paradigms. However, no algorithm clearly dominates all its competitors on all problems. Instead, the underlying variety of landscapes of optimization problems calls for a variety of algorithms to solve them efficiently. It is thus of prior importance to have access to mature and flexible software frameworks which allow for an efficient exploration of the algorithm design space. Such frameworks should be flexible enough to accommodate any kind of metaheuristics, and open enough to connect with higher-level optimization, monitoring and evaluation softwares. This article summarizes the features of the ParadisEO framework, a comprehensive C++ free software which targets the development of modular metaheuristics. ParadisEO provides a highly modular architecture, a large set of components, speed of execution and automated algorithm design features, which are key to modern approaches to metaheuristics development.",
+  "arxiv_url": "http://arxiv.org/abs/2105.00420v1",
+  "arxiv_id": "2105.00420v1",
+  "published": "2021-05-02T08:45:33Z",
+  "updated": "2021-05-02T08:45:33Z",
+  "authors": [
+    "Johann Dreo",
+    "Arnaud Liefooghe",
+    "Sébastien Verel",
+    "Marc Schoenauer",
+    "Juan J. Merelo",
+    "Alexandre Quemy",
+    "Benjamin Bouvier",
+    "Jan Gmys"
+  ],
+  "categories": [
+    "cs.NE",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.00420v1"
+}

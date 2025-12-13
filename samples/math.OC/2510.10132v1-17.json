@@ -1,0 +1,19 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 17,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Mathematical Modeling of Networks in Strength of Materials",
+  "abstract": "We study a material modeled as a network of nodes connected by edges. Using a discrete approach, we build a nonlinear algebraic system that connects applied forces to internal forces and node positions. The model can describe elasticity, plasticity, and possibly cracking. The goal is to solve this system and understand how the material responds. Students are asked to start with a simple triangle example and then apply the method to larger structures. The final aim is to solve the full system and justify the results, leading to a possible publication.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10132v1",
+  "arxiv_id": "2510.10132v1",
+  "published": "2025-10-11T09:31:21Z",
+  "updated": "2025-10-11T09:31:21Z",
+  "authors": [
+    "Ioannis Dassios"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10132v1"
+}

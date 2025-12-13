@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 33,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Adaptive Conditional Gradient Descent",
+  "abstract": "Selecting an effective step-size is a fundamental challenge in first-order optimization, especially for problems with non-Euclidean geometries. This paper presents a novel adaptive step-size strategy for optimization algorithms that rely on linear minimization oracles, as used in the Conditional Gradient or non-Euclidean Normalized Steepest Descent algorithms. Using a simple heuristic to estimate a local Lipschitz constant for the gradient, we can determine step-sizes that guarantee sufficient decrease at each iteration. More precisely, we establish convergence guarantees for our proposed Adaptive Conditional Gradient Descent algorithm, which covers as special cases both the classical Conditional Gradient algorithm and non-Euclidean Normalized Steepest Descent algorithms with adaptive step-sizes. Our analysis covers optimization of continuously differentiable functions in non-convex, quasar-convex, and strongly convex settings, achieving convergence rates that match state-of-the-art theoretical bounds. Comprehensive numerical experiments validate our theoretical findings and illustrate the practical effectiveness of Adaptive Conditional Gradient Descent. The results exhibit competitive performance, underscoring the potential of the adaptive step-size for applications.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11440v1",
+  "arxiv_id": "2510.11440v1",
+  "published": "2025-10-13T14:11:10Z",
+  "updated": "2025-10-13T14:11:10Z",
+  "authors": [
+    "Abbas Khademi",
+    "Antonio Silveti-Falls"
+  ],
+  "categories": [
+    "math.OC",
+    "stat.ML"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11440v1"
+}

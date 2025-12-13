@@ -1,0 +1,24 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 39,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Do You Know About My Nation? Investigating Multilingual Language Models' Cultural Literacy Through Factual Knowledge",
+  "abstract": "Most multilingual question-answering benchmarks, while covering a diverse pool of languages, do not factor in regional diversity in the information they capture and tend to be Western-centric. This introduces a significant gap in fairly evaluating multilingual models' comprehension of factual information from diverse geographical locations. To address this, we introduce XNationQA for investigating the cultural literacy of multilingual LLMs. XNationQA encompasses a total of 49,280 questions on the geography, culture, and history of nine countries, presented in seven languages. We benchmark eight standard multilingual LLMs on XNationQA and evaluate them using two novel transference metrics. Our analyses uncover a considerable discrepancy in the models' accessibility to culturally specific facts across languages. Notably, we often find that a model demonstrates greater knowledge of cultural information in English than in the dominant language of the respective culture. The models exhibit better performance in Western languages, although this does not necessarily translate to being more literate for Western countries, which is counterintuitive. Furthermore, we observe that models have a very limited ability to transfer knowledge across languages, particularly evident in open-source models.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00657v1",
+  "arxiv_id": "2511.00657v1",
+  "published": "2025-11-01T18:41:34Z",
+  "updated": "2025-11-01T18:41:34Z",
+  "authors": [
+    "Eshaan Tanwar",
+    "Anwoy Chatterjee",
+    "Michael Saxon",
+    "Alon Albalak",
+    "William Yang Wang",
+    "Tanmoy Chakraborty"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00657v1"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 42,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training",
+  "abstract": "While scaling laws for Large Language Models (LLMs) traditionally focus on proxy metrics like pretraining loss, predicting downstream task performance has been considered unreliable. This paper challenges that view by proposing a direct framework to model the scaling of benchmark performance from the training budget. We find that for a fixed token-to-parameter ratio, a simple power law can accurately describe the scaling behavior of log accuracy on multiple popular downstream tasks. Our results show that the direct approach extrapolates better than the previously proposed two-stage procedure, which is prone to compounding errors. Furthermore, we introduce functional forms that predict accuracy across token-to-parameter ratios and account for inference compute under repeated sampling. We validate our findings on models with up to 17B parameters trained on up to 350B tokens across two dataset mixtures. To support reproducibility and encourage future research, we release the complete set of pretraining losses and downstream evaluation results.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08894v1",
+  "arxiv_id": "2512.08894v1",
+  "published": "2025-12-09T18:33:48Z",
+  "updated": "2025-12-09T18:33:48Z",
+  "authors": [
+    "Jakub Krajewski",
+    "Amitis Shidani",
+    "Dan Busbridge",
+    "Sam Wiseman",
+    "Jason Ramapuram"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08894v1"
+}

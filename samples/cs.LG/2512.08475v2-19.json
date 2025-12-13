@@ -1,0 +1,20 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 19,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Solving Oversmoothing in GNNs via Nonlocal Message Passing: Algebraic Smoothing and Depth Scalability",
+  "abstract": "The relationship between Layer Normalization (LN) placement and the oversmoothing phenomenon remains underexplored. We identify a critical dilemma: Pre-LN architectures avoid oversmoothing but suffer from the curse of depth, while Post-LN architectures bypass the curse of depth but experience oversmoothing. To resolve this, we propose a new method based on Post-LN that induces algebraic smoothing, preventing oversmoothing without the curse of depth. Empirical results across five benchmarks demonstrate that our approach supports deeper networks (up to 256 layers) and improves performance, requiring no additional parameters. Key contributions: Theoretical Characterization: Analysis of LN dynamics and their impact on oversmoothing and the curse of depth. A Principled Solution: A parameter-efficient method that induces algebraic smoothing and avoids oversmoothing and the curse of depth. Empirical Validation: Extensive experiments showing the effectiveness of the method in deeper GNNs.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08475v2",
+  "arxiv_id": "2512.08475v2",
+  "published": "2025-12-09T10:49:01Z",
+  "updated": "2025-12-10T07:39:29Z",
+  "authors": [
+    "Weiqi Guan",
+    "Junlin He"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08475v2"
+}

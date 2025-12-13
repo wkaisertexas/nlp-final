@@ -1,0 +1,20 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 41,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Robust Least Squares Problems with Binary Uncertain Data",
+  "abstract": "We propose a Binary Robust Least Squares (BRLS) model that encompasses key robust least squares formulations, such as those involving uncertain binary labels and adversarial noise constrained within a hypercube. We show that the geometric structure of the noise propagation matrix, particularly whether its columns form acute or obtuse angles, implies the supermodularity or submodularity of the inner maximization problem. This structural property enables us to integrate powerful combinatorial optimization tools into a gradient-based minimax algorithmic framework. For the robust linear least squares problem with the supermodularity, we establish the relationship between the minimax points of BRLS and saddle points of its continuous relaxation, and propose a projected gradient algorithm computing $ε$-global minimax points in $O(ε^{-2})$ iterations. For the robust nonlinear least squares problem with supermodularity, we develop a revised framework that finds $ε$-stationary points in the sense of expectation within $O(ε^{-4})$ iterations. For the robust linear least squares problem with the submodularity, we employ a double greedy algorithm as a subsolver, guaranteeing a $(\\frac{1}{3}, ε)$-approximate minimax point in $O(ε^{-2})$ iterations. Numerical experiments on health status prediction and phase retrieval demonstrate that BRLS achieves superior robustness against structured noise compared to classical least squares problems and LASSO.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11519v1",
+  "arxiv_id": "2510.11519v1",
+  "published": "2025-10-13T15:24:49Z",
+  "updated": "2025-10-13T15:24:49Z",
+  "authors": [
+    "Yang Zhou",
+    "Xiaojun Chen"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11519v1"
+}

@@ -1,0 +1,23 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 26,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "I2E2S2R Rumor Spreading Model in Homogeneous Network with Hesitating and Forgetting Mechanisms",
+  "abstract": "The spreading and controlling of rumors have great impacts on our society. The transmission of infectious diseases and the spreading of rumors have some common scenarios. Like cross-infection propagation of diseases, two or many kinds of rumors or information may spread at the same time. In this paper, we propose a novel I2E2S2R rumor-spreading model in a homogeneous network. The rumor-free equilibrium, as well as the basic reproduction number, have been calculated from the mean-field equations of the model. Lyapunov function and the LaSalle invariance principle are used to establish the global stability of the rumor-free equilibrium. In numerical simulations, it is perceived that a higher degree of network helps to spread rumors quickly. We have also found that making people aware can help to disappear rumors faster from the network. In addition, making people divert from the rumor to exact information can lessen the spreading of the rumor.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10672v1",
+  "arxiv_id": "2510.10672v1",
+  "published": "2025-10-12T15:57:33Z",
+  "updated": "2025-10-12T15:57:33Z",
+  "authors": [
+    "Md. Nahid Hasan",
+    "Sujana Azmi Polin",
+    "Saiful Islam",
+    "Chandra Nath Podder"
+  ],
+  "categories": [
+    "physics.soc-ph",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10672v1"
+}

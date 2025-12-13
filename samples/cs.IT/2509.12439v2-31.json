@@ -1,0 +1,19 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 31,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Exploring the entropic region",
+  "abstract": "The paper explores three known methods, their variants and limitations, that can be used to obtain new entropy inequalities. The Copy Lemma was distilled from the original Zhang-Yeung construction which produced the first non-Shannon inequality. Its iterated version, effects of symmetrizations, and connections with polyhedral vertex enumeration are discussed. Another method, derived from the principle of maximum entropy, has the Copy Lemma as a special case. Nevertheless, none of the two presented variants is known to generate more inequalities than the iterated Copy Lemma. Finally, the Ahlswede-Körner method is shown to employ a hidden application of the Copy Lemma - the underlying lemma alone cannot generate new inequalities -, which makes this method strictly weaker than the Copy Lemma. The paper is written in a tutorial style and concludes with a list of open questions and research problems.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12439v2",
+  "arxiv_id": "2509.12439v2",
+  "published": "2025-09-15T20:45:25Z",
+  "updated": "2025-09-28T17:38:27Z",
+  "authors": [
+    "Laszlo Csirmaz"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12439v2"
+}

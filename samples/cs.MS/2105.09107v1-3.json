@@ -1,0 +1,24 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 3,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Mill.jl and JsonGrinder.jl: automated differentiable feature extraction for learning from raw JSON data",
+  "abstract": "Learning from raw data input, thus limiting the need for manual feature engineering, is one of the key components of many successful applications of machine learning methods. While machine learning problems are often formulated on data that naturally translate into a vector representation suitable for classifiers, there are data sources, for example in cybersecurity, that are naturally represented in diverse files with a unifying hierarchical structure, such as XML, JSON, and Protocol Buffers. Converting this data to vector (tensor) representation is generally done by manual feature engineering, which is laborious, lossy, and prone to human bias about the importance of particular features. Mill and JsonGrinder is a tandem of libraries, which fully automates the conversion. Starting with an arbitrary set of JSON samples, they create a differentiable machine learning model capable of infer from further JSON samples in their raw form.",
+  "arxiv_url": "http://arxiv.org/abs/2105.09107v1",
+  "arxiv_id": "2105.09107v1",
+  "published": "2021-05-19T13:02:10Z",
+  "updated": "2021-05-19T13:02:10Z",
+  "authors": [
+    "Simon Mandlik",
+    "Matej Racinsky",
+    "Viliam Lisy",
+    "Tomas Pevny"
+  ],
+  "categories": [
+    "stat.ML",
+    "cs.LG",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.09107v1"
+}

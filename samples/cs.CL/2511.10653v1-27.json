@@ -1,0 +1,25 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 27,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Hybrid Quantum Transformer for Language Generation",
+  "abstract": "Although quantum computing has been increasingly applied to replace classical computation, most existing quantum or hybrid models remain confined to simple tasks, with no successful application to large-scale natural language generation to date. In this work, we present the first hybrid quantum-classical large language model (LLM) for natural language generation, HyQuT, capable of performing coherent and context-aware dialogue. The proposed architecture integrates variational quantum circuits (VQCs) into the Transformer framework at both 8M and 150M parameter scales. Experimental results show that a minimal number of qubits (10 qubits with 80 quantum gates) can replace about 10% of the classical parameters in the 150M-parameter model, while achieving comparable convergence stability and generation quality. This study provides an early demonstration of the feasibility of integrating quantum computing to large-scale generative language models.",
+  "arxiv_url": "http://arxiv.org/abs/2511.10653v1",
+  "arxiv_id": "2511.10653v1",
+  "published": "2025-11-02T10:17:45Z",
+  "updated": "2025-11-02T10:17:45Z",
+  "authors": [
+    "Desheng Kong",
+    "Xiangshuo Cui",
+    "Jiaying Jin",
+    "Jing Xu",
+    "Donglin Wang"
+  ],
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "quant-ph"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.10653v1"
+}

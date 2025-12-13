@@ -1,0 +1,23 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 44,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "A Tight Quantum Algorithm for Multiple Collision Search",
+  "abstract": "Searching for collisions in random functions is a fundamental computational problem, with many applications in symmetric and asymmetric cryptanalysis. When one searches for a single collision, the known quantum algorithms match the query lower bound. This is not the case for the problem of finding multiple collisions, despite its regular appearance as a sub-component in sieving-type algorithms. At EUROCRYPT 2019, Liu and Zhandry gave a query lower bound $Ω(2^{m/3 + 2k/3})$ for finding $2^k$ collisions in a random function with m-bit output. At EUROCRYPT 2023, Bonnetain et al. gave a quantum algorithm matching this bound for a large range of $m$ and $k$, but not all admissible values. Like many previous collision-finding algorithms, theirs is based on the MNRS quantum walk framework, but it chains the walks by reusing the state after outputting a collision. In this paper, we give a new algorithm that tackles the remaining non-optimal range, closing the problem. Our algorithm is tight (up to a polynomial factor) in queries, and also in time under a quantum RAM assumption. The idea is to extend the chained walk to a regime in which several collisions are returned at each step, and the ``walks'' themselves only perform a single diffusion layer.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13909v1",
+  "arxiv_id": "2509.13909v1",
+  "published": "2025-09-17T11:15:02Z",
+  "updated": "2025-09-17T11:15:02Z",
+  "authors": [
+    "Xavier Bonnetain",
+    "Johanna Loyer",
+    "André Schrottenloher",
+    "Yixin Shen"
+  ],
+  "categories": [
+    "quant-ph",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13909v1"
+}

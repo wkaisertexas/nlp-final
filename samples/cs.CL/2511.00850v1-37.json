@@ -1,0 +1,30 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 37,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "MULTI-Bench: A Multi-Turn Interactive Benchmark for Assessing Emotional Intelligence ability of Spoken Dialogue Models",
+  "abstract": "Spoken Dialogue Models (SDMs) have advanced rapidly, yet their ability to sustain genuinely interactive multi-turn conversations remains underexplored, as most benchmarks focus on single-turn exchanges. We introduce Multi-Bench, the first benchmark explicitly designed to evaluate SDMs in multi-turn interactive dialogue with an emphasis on emotional intelligence. Multi-Bench employs a hierarchical structure with a basic track for emotion understanding and reasoning and an advanced track for emotion support and application. It comprises five carefully designed tasks and about 3.2K samples, ranging from emotion recognition to complex reasoning and interactive dialogue, supported by a reproducible evaluation framework. We evaluate six representative SDMs on eight subsets of Multi-Bench. Results show that while current SDMs achieve good performance on basic understanding tasks, they still have room for improvement in advanced multi-turn interactive dialogue and reasoning-related tasks, particularly in emotion awareness and application.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00850v1",
+  "arxiv_id": "2511.00850v1",
+  "published": "2025-11-02T08:22:30Z",
+  "updated": "2025-11-02T08:22:30Z",
+  "authors": [
+    "Yayue Deng",
+    "Guoqiang Hu",
+    "Haiyang Sun",
+    "Xiangyu Zhang",
+    "Haoyang Zhang",
+    "Fei Tian",
+    "Xuerui Yang",
+    "Gang Yu",
+    "Eng Siong Chng"
+  ],
+  "categories": [
+    "eess.AS",
+    "cs.AI",
+    "cs.CL",
+    "cs.SD"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00850v1"
+}

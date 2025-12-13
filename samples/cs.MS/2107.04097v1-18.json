@@ -1,0 +1,23 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 18,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Decomposition algorithms for tensors and polynomials",
+  "abstract": "We give algorithms to compute decompositions of a given polynomial, or more generally mixed tensor, as sum of rank one tensors, and to establish whether such a decomposition is unique. In particular, we present methods to compute the decomposition of a general plane quintic in seven powers, and of a general space cubic in five powers; the two decompositions of a general plane sextic of rank nine, and the five decompositions of a general plane septic. Furthermore, we give Magma implementations of all our algorithms.",
+  "arxiv_url": "http://arxiv.org/abs/2107.04097v1",
+  "arxiv_id": "2107.04097v1",
+  "published": "2021-07-08T20:31:05Z",
+  "updated": "2021-07-08T20:31:05Z",
+  "authors": [
+    "Antonio Laface",
+    "Alex Massarenti",
+    "Rick Rischter"
+  ],
+  "categories": [
+    "math.AG",
+    "cs.MS",
+    "cs.SC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2107.04097v1"
+}

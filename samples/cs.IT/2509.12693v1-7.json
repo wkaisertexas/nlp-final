@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 7,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Three Classes of Twisted Gabidulin Codes with Different Twists",
+  "abstract": "Twisted Gabidulin codes are an extension of Gabidulin codes and have recently attracted great attention. In this paper, we study three classes of twisted Gabidulin codes with different twists. Moreover, we establish necessary and sufficient conditions for them to be maximum rank distance (MRD) codes, determine the conditions under which they are not MRD codes, and construct several classes of MRD codes via twisted Gabidulin codes. In addition, considering these codes in the Hamming metric, we provide necessary and sufficient conditions for them to be maximum distance separable (MDS), almost MDS, or near MDS. Finally, we investigate the covering radii and deep holes of twisted Gabidulin codes.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12693v1",
+  "arxiv_id": "2509.12693v1",
+  "published": "2025-09-16T05:40:55Z",
+  "updated": "2025-09-16T05:40:55Z",
+  "authors": [
+    "Ran Li",
+    "Fang-Wei Fu",
+    "Weijun Fang"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12693v1"
+}

@@ -1,0 +1,23 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 46,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Distributionally Robust Control with End-to-End Statistically Guaranteed Metric Learning",
+  "abstract": "Wasserstein distributionally robust control (DRC) recently emerges as a principled paradigm for handling uncertainty in stochastic dynamical systems. However, it constructs data-driven ambiguity sets via uniform distribution shifts before sequentially incorporating them into downstream control synthesis. This segregation between ambiguity set construction and control objectives inherently introduces a structural misalignment, which undesirably leads to conservative control policies with sub-optimal performance. To address this limitation, we propose a novel end-to-end finite-horizon Wasserstein DRC framework that integrates the learning of anisotropic Wasserstein metrics with downstream control tasks in a closed-loop manner, thus enabling ambiguity sets to be systematically adjusted along performance-critical directions and yielding more effective control policies. This framework is formulated as a bilevel program: the inner level characterizes dynamical system evolution under DRC, while the outer level refines the anisotropic metric leveraging control-performance feedback across a range of initial conditions. To solve this program efficiently, we develop a stochastic augmented Lagrangian algorithm tailored to the bilevel structure. Theoretically, we prove that the learned ambiguity sets preserve statistical finite-sample guarantees under a novel radius adjustment mechanism, and we establish the well-posedness of the bilevel formulation by demonstrating its continuity with respect to the learnable metric. Furthermore, we show that the algorithm converges to stationary points of the outer level problem, which are statistically consistent with the optimal metric at a non-asymptotic convergence rate. Experiments on both numerical and inventory control tasks verify that the proposed framework achieves superior closed-loop performance and robustness compared against state-of-the-art methods.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10214v1",
+  "arxiv_id": "2510.10214v1",
+  "published": "2025-10-11T13:40:49Z",
+  "updated": "2025-10-11T13:40:49Z",
+  "authors": [
+    "Jingyi Wu",
+    "Chao Ning",
+    "Yang Shi"
+  ],
+  "categories": [
+    "math.OC",
+    "cs.AI",
+    "eess.SY"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10214v1"
+}

@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 4,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Dynamic Line Ratings in AC Optimal Power Flow: Transient Temperature, Decomposition, and Large-scale Evaluation",
+  "abstract": "As power grids experience increasing renewable penetration and rapid load growth from AI data centers and electrification, alleviating line congestion becomes critical to unlocking additional grid capacity. This work investigates Dynamic Line Rating (DLR), a congestion mitigation method that adjusts power line current limits in response to meteorological conditions. Unlike traditional approaches that impose predefined time-varying limits, we propose a novel optimization framework that embeds the transient-state heat equation governing conductor temperature dynamics, enabling direct constraints on conductor temperature rather than simplified steady-state approximations. We derive a closed-form solution to the heat equation, enabling a finite-dimensional reformulation of the dynamics. We then leverage a distributed decomposition method, a bi-level Alternating Direction Method of Multipliers (ADMM) algorithm with provable convergence, aided by regularity properties of the heat equation solution. These modeling and algorithmic innovations allow us to conduct the first large-scale evaluation of DLR using multi-period AC optimal power flow. Numerical experiments on the 2000-bus Texas grid demonstrate that DLR allows significant reduction in generation cost in congested systems over Static Line Rating (SLR) and Ambient Adjusted Ratings (AAR). The transient temperature formulation provides additional grid flexibility and headroom benefits with minimal computational overhead.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10832v1",
+  "arxiv_id": "2510.10832v1",
+  "published": "2025-10-12T22:48:59Z",
+  "updated": "2025-10-12T22:48:59Z",
+  "authors": [
+    "Baptiste Rabecq",
+    "Thomas Lee",
+    "Andy Sun"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10832v1"
+}

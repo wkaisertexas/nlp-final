@@ -1,0 +1,23 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 47,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Topology optimization using the unsmooth variational topology optimization (UNVARTOP) method. An educational implementation in Matlab",
+  "abstract": "This paper presents an efficient and comprehensive MATLAB code to solve two-dimensional structural topology optimization problems, including minimum mean compliance, compliant mechanism synthesis and multi-load compliance problems. The Unsmooth Variational Topology Optimization (UNVARTOP) method, developed by the authors in a previous work, is used in the topology optimization code, based on the finite element method (FEM), to compute the sensitivity and update the topology. The paper also includes instructions to improve the bisection algorithm, modify the computation of the Lagrangian multiplier by using an Augmented Lagrangian to impose the constraint, implement heat conduction problems and extend the code to three-dimensional topology optimization problems. The code, intended for students and newcomers in topology optimization, is included as an appendix (Appendix A) and it can be downloaded from https://github.com/DanielYago together with supplementary material.",
+  "arxiv_url": "http://arxiv.org/abs/2107.07763v1",
+  "arxiv_id": "2107.07763v1",
+  "published": "2021-07-16T08:39:47Z",
+  "updated": "2021-07-16T08:39:47Z",
+  "authors": [
+    "Daniel Yago",
+    "Juan Cante",
+    "Oriol Lloberas-Valls",
+    "Javier Oliver"
+  ],
+  "categories": [
+    "cs.CE",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2107.07763v1"
+}

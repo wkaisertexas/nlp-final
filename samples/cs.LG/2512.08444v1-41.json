@@ -1,0 +1,24 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 41,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Learned iterative networks: An operator learning perspective",
+  "abstract": "Learned image reconstruction has become a pillar in computational imaging and inverse problems. Among the most successful approaches are learned iterative networks, which are formulated by unrolling classical iterative optimisation algorithms for solving variational problems. While the underlying algorithm is usually formulated in the functional analytic setting, learned approaches are often viewed as purely discrete. In this chapter we present a unified operator view for learned iterative networks. Specifically, we formulate a learned reconstruction operator, defining how to compute, and separately the learning problem, which defines what to compute. In this setting we present common approaches and show that many approaches are closely related in their core. We review linear as well as nonlinear inverse problems in this framework and present a short numerical study to conclude.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08444v1",
+  "arxiv_id": "2512.08444v1",
+  "published": "2025-12-09T10:18:51Z",
+  "updated": "2025-12-09T10:18:51Z",
+  "authors": [
+    "Andreas Hauptmann",
+    "Ozan Öktem"
+  ],
+  "categories": [
+    "eess.IV",
+    "cs.LG",
+    "math.FA",
+    "math.NA",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08444v1"
+}

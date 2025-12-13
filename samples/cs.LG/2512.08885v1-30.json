@@ -1,0 +1,23 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 30,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Explainable Anomaly Detection for Industrial IoT Data Streams",
+  "abstract": "Industrial maintenance is being transformed by the Internet of Things and edge computing, generating continuous data streams that demand real-time, adaptive decision-making under limited computational resources. While data stream mining (DSM) addresses this challenge, most methods assume fully supervised settings, yet in practice, ground-truth labels are often delayed or unavailable. This paper presents a collaborative DSM framework that integrates unsupervised anomaly detection with interactive, human-in-the-loop learning to support maintenance decisions. We employ an online Isolation Forest and enhance interpretability using incremental Partial Dependence Plots and a feature importance score, derived from deviations of Individual Conditional Expectation curves from a fading average, enabling users to dynamically reassess feature relevance and adjust anomaly thresholds. We describe the real-time implementation and provide initial results for fault detection in a Jacquard loom unit. Ongoing work targets continuous monitoring to predict and explain imminent bearing failures.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08885v1",
+  "arxiv_id": "2512.08885v1",
+  "published": "2025-12-09T18:20:35Z",
+  "updated": "2025-12-09T18:20:35Z",
+  "authors": [
+    "Ana Rita Paupério",
+    "Diogo Risca",
+    "Afonso Lourenço",
+    "Goreti Marreiros",
+    "Ricardo Martins"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08885v1"
+}

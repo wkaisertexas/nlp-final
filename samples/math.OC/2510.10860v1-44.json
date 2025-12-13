@@ -1,0 +1,20 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 44,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Martingale Optimal Transport and Martingale Schrödinger Bridges for Calibration of Stochastic Volatility Models",
+  "abstract": "Motivated by recent developments in the calibration of stochastic volatility models (SVMs for short), we study continuous-time formulations of martingale optimal transport and martingale Schrödinger bridge problems. We establish duality formulas and also provide alternative proofs, via different techniques, of duality results previously established in the mathematical finance literature. Applications include calibration of SVMs to SPX options, as well as joint calibration to both SPX and VIX options.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10860v1",
+  "arxiv_id": "2510.10860v1",
+  "published": "2025-10-12T23:56:03Z",
+  "updated": "2025-10-12T23:56:03Z",
+  "authors": [
+    "Antonios Zitridis"
+  ],
+  "categories": [
+    "math.OC",
+    "math.PR"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10860v1"
+}

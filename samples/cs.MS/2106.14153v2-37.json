@@ -1,0 +1,23 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 37,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Automatic Differentiation With Higher Infinitesimals, or Computational Smooth Infinitesimal Analysis in Weil Algebra",
+  "abstract": "We propose an algorithm to compute the $C^\\infty$-ring structure of arbitrary Weil algebra. It allows us to do some analysis with higher infinitesimals numerically and symbolically. To that end, we first give a brief description of the (Forward-mode) automatic differentiation (AD) in terms of $C^\\infty$-rings. The notion of a $C^\\infty$-ring was introduced by Lawvere and used as the fundamental building block of smooth infinitesimal analysis and synthetic differential geometry. We argue that interpreting AD in terms of $C^\\infty$-rings gives us a unifying theoretical framework and modular ways to express multivariate partial derivatives. In particular, we can \"package\" higher-order Forward-mode AD as a Weil algebra, and take tensor products to compose them to achieve multivariate higher-order AD. The algorithms in the present paper can also be used for a pedagogical purpose in learning and studying smooth infinitesimal analysis as well.",
+  "arxiv_url": "http://arxiv.org/abs/2106.14153v2",
+  "arxiv_id": "2106.14153v2",
+  "published": "2021-06-27T06:17:26Z",
+  "updated": "2021-07-05T03:22:50Z",
+  "authors": [
+    "Hiromi Ishii"
+  ],
+  "categories": [
+    "cs.SC",
+    "cs.MS",
+    "math.CT",
+    "math.DG",
+    "math.NA"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2106.14153v2"
+}

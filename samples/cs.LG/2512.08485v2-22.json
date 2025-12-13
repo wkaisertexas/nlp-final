@@ -1,0 +1,21 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 22,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Optimal Perturbation Budget Allocation for Data Poisoning in Offline Reinforcement Learning",
+  "abstract": "Offline Reinforcement Learning (RL) enables policy optimization from static datasets but is inherently vulnerable to data poisoning attacks. Existing attack strategies typically rely on locally uniform perturbations, which treat all samples indiscriminately. This approach is inefficient, as it wastes the perturbation budget on low-impact samples, and lacks stealthiness due to significant statistical deviations. In this paper, we propose a novel Global Budget Allocation attack strategy. Leveraging the theoretical insight that a sample's influence on value function convergence is proportional to its Temporal Difference (TD) error, we formulate the attack as a global resource allocation problem. We derive a closed-form solution where perturbation magnitudes are assigned proportional to the TD-error sensitivity under a global L2 constraint. Empirical results on D4RL benchmarks demonstrate that our method significantly outperforms baseline strategies, achieving up to 80% performance degradation with minimal perturbations that evade detection by state-of-the-art statistical and spectral defenses.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08485v2",
+  "arxiv_id": "2512.08485v2",
+  "published": "2025-12-09T11:04:37Z",
+  "updated": "2025-12-10T07:43:34Z",
+  "authors": [
+    "Junnan Qiu",
+    "Yuanjie Zhao",
+    "Jie Li"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08485v2"
+}

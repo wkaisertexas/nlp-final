@@ -1,0 +1,23 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 23,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "An Efficient Solution Method for Solving Convex Separable Quadratic Optimization Problems",
+  "abstract": "Convex separable quadratic optimization problems occur in many practical applications. In this paper, based on an iterative resolution scheme of the KKT system, we develop an efficient method for solving a quadratic programming problem with a convex separable objective function subject to multiple convex separable constraints. We show that the proposed approach leads to a dual coordinate ascent algorithm and provide a convergence proof. Numerical experiments support the superior performance of the proposed method to that of the Gurobi solver, especially for solving large-scale convex separate quadratic programming problems.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11554v1",
+  "arxiv_id": "2510.11554v1",
+  "published": "2025-10-13T15:54:55Z",
+  "updated": "2025-10-13T15:54:55Z",
+  "authors": [
+    "Shaoze Li",
+    "Junhao Wu",
+    "Cheng Lu",
+    "Zhibin Deng",
+    "Shu-Cherng Fang"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11554v1"
+}

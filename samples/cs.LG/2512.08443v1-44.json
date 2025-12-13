@@ -1,0 +1,20 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 44,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Fully Decentralized Certified Unlearning",
+  "abstract": "Machine unlearning (MU) seeks to remove the influence of specified data from a trained model in response to privacy requests or data poisoning. While certified unlearning has been analyzed in centralized and server-orchestrated federated settings (via guarantees analogous to differential privacy, DP), the decentralized setting -- where peers communicate without a coordinator remains underexplored. We study certified unlearning in decentralized networks with fixed topologies and propose RR-DU, a random-walk procedure that performs one projected gradient ascent step on the forget set at the unlearning client and a geometrically distributed number of projected descent steps on the retained data elsewhere, combined with subsampled Gaussian noise and projection onto a trust region around the original model. We provide (i) convergence guarantees in the convex case and stationarity guarantees in the nonconvex case, (ii) $(\\varepsilon,δ)$ network-unlearning certificates on client views via subsampled Gaussian Rényi DP (RDP) with segment-level subsampling, and (iii) deletion-capacity bounds that scale with the forget-to-local data ratio and quantify the effect of decentralization (network mixing and randomized subsampling) on the privacy-utility trade-off. Empirically, on image benchmarks (MNIST, CIFAR-10), RR-DU matches a given $(\\varepsilon,δ)$ while achieving higher test accuracy than decentralized DP baselines and reducing forget accuracy to random guessing ($\\approx 10\\%$).",
+  "arxiv_url": "http://arxiv.org/abs/2512.08443v1",
+  "arxiv_id": "2512.08443v1",
+  "published": "2025-12-09T10:15:15Z",
+  "updated": "2025-12-09T10:15:15Z",
+  "authors": [
+    "Hithem Lamri",
+    "Michail Maniatakos"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08443v1"
+}

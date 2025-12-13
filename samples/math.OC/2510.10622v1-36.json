@@ -1,0 +1,23 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 36,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Homogenization-based optimization of wall thickness distribution for TPMS two-fluid heat exchangers",
+  "abstract": "Triply Periodic Minimal Surface (TPMS) structures are attracting growing attention as promising geometries for next-generation high-performance heat exchangers (HXs), due to their continuous flow paths and high surface-area-to-volume ratio that enhance heat transfer performance. Among these, graded TPMS structures with spatially varying thickness have emerged as a potential means to further improve performance. This study proposes an optimization method of wall thickness distribution for TPMS HXs based on an effective porous media model, which allows accurate performance prediction while significantly reducing computational cost. The proposed method is applied to a gyroid two-fluid HX aiming to improve the thermal-hydraulic performance. Furthermore, full-scale numerical simulations of the optimized-thickness design show a 12.2% improvement in the performance evaluation criterion (PEC) compared to the uniform-thickness design. The improvement is primarily attributed to the optimized non-uniform wall thickness, which directs more flow toward the core ends and enhances velocity uniformity. As a result, heat transfer is enhanced at the core ends, leading to more effective use of the entire HX core and improved overall thermal performance.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10622v1",
+  "arxiv_id": "2510.10622v1",
+  "published": "2025-10-12T14:02:42Z",
+  "updated": "2025-10-12T14:02:42Z",
+  "authors": [
+    "Kaito Ohtani",
+    "Hiroki Kawabe",
+    "Kentaro Yaji",
+    "Kikuo Fujita",
+    "Vikrant Aute"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10622v1"
+}

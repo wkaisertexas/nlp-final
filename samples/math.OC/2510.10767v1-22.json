@@ -1,0 +1,25 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 22,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Understanding Sampler Stochasticity in Training Diffusion Models for RLHF",
+  "abstract": "Reinforcement Learning from Human Feedback (RLHF) is increasingly used to fine-tune diffusion models, but a key challenge arises from the mismatch between stochastic samplers used during training and deterministic samplers used during inference. In practice, models are fine-tuned using stochastic SDE samplers to encourage exploration, while inference typically relies on deterministic ODE samplers for efficiency and stability. This discrepancy induces a reward gap, raising concerns about whether high-quality outputs can be expected during inference. In this paper, we theoretically characterize this reward gap and provide non-vacuous bounds for general diffusion models, along with sharper convergence rates for Variance Exploding (VE) and Variance Preserving (VP) Gaussian models. Methodologically, we adopt the generalized denoising diffusion implicit models (gDDIM) framework to support arbitrarily high levels of stochasticity, preserving data marginals throughout. Empirically, our findings through large-scale experiments on text-to-image models using denoising diffusion policy optimization (DDPO) and mixed group relative policy optimization (MixGRPO) validate that reward gaps consistently narrow over training, and ODE sampling quality improves when models are updated using higher-stochasticity SDE training.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10767v1",
+  "arxiv_id": "2510.10767v1",
+  "published": "2025-10-12T19:08:38Z",
+  "updated": "2025-10-12T19:08:38Z",
+  "authors": [
+    "Jiayuan Sheng",
+    "Hanyang Zhao",
+    "Haoxian Chen",
+    "David D. Yao",
+    "Wenpin Tang"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10767v1"
+}

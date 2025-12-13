@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 40,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Second-order Optimization under Heavy-Tailed Noise: Hessian Clipping and Sample Complexity Limits",
+  "abstract": "Heavy-tailed noise is pervasive in modern machine learning applications, arising from data heterogeneity, outliers, and non-stationary stochastic environments. While second-order methods can significantly accelerate convergence in light-tailed or bounded-noise settings, such algorithms are often brittle and lack guarantees under heavy-tailed noise -- precisely the regimes where robustness is most critical. In this work, we take a first step toward a theoretical understanding of second-order optimization under heavy-tailed noise. We consider a setting where stochastic gradients and Hessians have only bounded $p$-th moments, for some $p\\in (1,2]$, and establish tight lower bounds on the sample complexity of any second-order method. We then develop a variant of normalized stochastic gradient descent that leverages second-order information and provably matches these lower bounds. To address the instability caused by large deviations, we introduce a novel algorithm based on gradient and Hessian clipping, and prove high-probability upper bounds that nearly match the fundamental limits. Our results provide the first comprehensive sample complexity characterization for second-order optimization under heavy-tailed noise. This positions Hessian clipping as a robust and theoretically sound strategy for second-order algorithm design in heavy-tailed regimes.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10690v1",
+  "arxiv_id": "2510.10690v1",
+  "published": "2025-10-12T16:36:54Z",
+  "updated": "2025-10-12T16:36:54Z",
+  "authors": [
+    "Abdurakhmon Sadiev",
+    "Peter Richtárik",
+    "Ilyas Fatkhullin"
+  ],
+  "categories": [
+    "math.OC",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10690v1"
+}

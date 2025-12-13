@@ -1,0 +1,20 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 39,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Inference of unknown syndrome values in the implementation of the Berlekamp-Massey-Sakata algorithm",
+  "abstract": "We study the problem of finding those missing syndrome values that are needed to implment the Berlekamp-Massey-Sakata algorithm as the Feng-Rao Majority Voting for algebraic geometric codes. We apply our results to solve syndrome correction in abelian codes.",
+  "arxiv_url": "http://arxiv.org/abs/2509.14835v1",
+  "arxiv_id": "2509.14835v1",
+  "published": "2025-09-18T10:57:30Z",
+  "updated": "2025-09-18T10:57:30Z",
+  "authors": [
+    "J. J. Bernal",
+    "J. J. Simón"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.14835v1"
+}

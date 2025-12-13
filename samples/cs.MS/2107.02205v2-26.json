@@ -1,0 +1,22 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 26,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "DIRECTGO: A new DIRECT-type MATLAB toolbox for derivative-free global optimization",
+  "abstract": "In this work, we introduce DIRECTGO, a new MATLAB toolbox for derivative-free global optimization. DIRECTGO collects various deterministic derivative-free DIRECT-type algorithms for box-constrained, generally-constrained, and problems with hidden constraints. Each sequential algorithm is implemented in two ways: using static and dynamic data structures for more efficient information storage and organization. Furthermore, parallel schemes are applied to some promising algorithms within DIRECTGO. The toolbox is equipped with a graphical user interface (GUI), ensuring the user-friendly use of all functionalities available in DIRECTGO. Available features are demonstrated in detailed computational studies using a comprehensive DIRECTGOLib v1.0 library of global optimization test problems. Additionally, eleven classical engineering design problems illustrate the potential of DIRECTGO to solve challenging real-world problems. Finally, the appendix gives examples of accompanying MATLAB programs and provides a synopsis of its use on the test problems with box and general constraints.",
+  "arxiv_url": "http://arxiv.org/abs/2107.02205v2",
+  "arxiv_id": "2107.02205v2",
+  "published": "2021-07-05T18:13:21Z",
+  "updated": "2022-04-28T13:45:08Z",
+  "authors": [
+    "Linas Stripinis",
+    "Remigijus Paulavičius"
+  ],
+  "categories": [
+    "math.OC",
+    "cs.DS",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2107.02205v2"
+}

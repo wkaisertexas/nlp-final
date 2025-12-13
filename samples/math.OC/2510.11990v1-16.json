@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 16,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Linear Convergence of a Unified Primal--Dual Algorithm for Convex--Concave Saddle Point Problems with Quadratic Growth",
+  "abstract": "In this paper, we study saddle point (SP) problems, focusing on convex-concave optimization involving functions that satisfy either two-sided quadratic functional growth (QFG) or two-sided quadratic gradient growth (QGG)--novel conditions tailored specifically for SP problems as extensions of quadratic growth conditions in minimization. These conditions relax the traditional requirement of strong convexity-strong concavity, thereby encompassing a broader class of problems. We propose a generalized accelerated primal-dual (GAPD) algorithm to solve SP problems with non-bilinear objective functions, unifying and extending existing methods. We prove that our method achieves a linear convergence rate under these relaxed conditions. Additionally, we provide examples of structured SP problems that satisfy either two-sided QFG or QGG, demonstrating the practical applicability and relevance of our approach.",
+  "arxiv_url": "http://arxiv.org/abs/2510.11990v1",
+  "arxiv_id": "2510.11990v1",
+  "published": "2025-10-13T22:31:20Z",
+  "updated": "2025-10-13T22:31:20Z",
+  "authors": [
+    "Cody Melcher",
+    "Afrooz Jalilzadeh",
+    "Erfan Yazdandoost Hamedani"
+  ],
+  "categories": [
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.11990v1"
+}

@@ -1,0 +1,25 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 38,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "An Incentive-Compatible Reward Sharing Mechanism for Mitigating Mirroring Attacks in Decentralized Data-Feed Systems",
+  "abstract": "Decentralized data-feed systems enable blockchain-based smart contracts to access off-chain information by aggregating values from multiple oracles. To improve accuracy, these systems typically use an aggregation function, such as majority voting, to consolidate the inputs they receive from oracles and make a decision. Depending on the final decision and the values reported by the oracles, the participating oracles are compensated through shared rewards. However, such incentive mechanisms are vulnerable to mirroring attacks, where a single user controls multiple oracles to bias the decision of the aggregation function and maximize rewards. This paper analyzes the impact of mirroring attacks on the reliability and dependability of majority voting-based data-feed systems. We demonstrate how existing incentive mechanisms can unintentionally encourage rational users to implement such attacks. To address this, we propose a new incentive mechanism that discourages Sybil behavior. We prove that the proposed mechanism leads to a Nash Equilibrium in which each user operates only one oracle. Finally, we discuss the practical implementation of the proposed incentive mechanism and provide numerical examples to demonstrate its effectiveness.",
+  "arxiv_url": "http://arxiv.org/abs/2509.11294v1",
+  "arxiv_id": "2509.11294v1",
+  "published": "2025-09-14T14:33:17Z",
+  "updated": "2025-09-14T14:33:17Z",
+  "authors": [
+    "Sina Aeeneh",
+    "Nikola Zlatanov",
+    "Jiangshan Yu"
+  ],
+  "categories": [
+    "cs.GT",
+    "cs.ET",
+    "cs.IR",
+    "cs.IT",
+    "math.PR"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.11294v1"
+}

@@ -1,0 +1,21 @@
+{
+  "category": "cs.CL",
+  "category_name": "computational_linguistics",
+  "sample_num": 1,
+  "fetched_at_utc": "2025-12-13T16:49:10.530009+00:00",
+  "title": "Do Methods to Jailbreak and Defend LLMs Generalize Across Languages?",
+  "abstract": "Large language models (LLMs) undergo safety alignment after training and tuning, yet recent work shows that safety can be bypassed through jailbreak attacks. While many jailbreaks and defenses exist, their cross-lingual generalization remains underexplored. This paper presents the first systematic multilingual evaluation of jailbreaks and defenses across ten languages -- spanning high-, medium-, and low-resource languages -- using six LLMs on HarmBench and AdvBench. We assess two jailbreak types: logical-expression-based and adversarial-prompt-based. For both types, attack success and defense robustness vary across languages: high-resource languages are safer under standard queries but more vulnerable to adversarial ones. Simple defenses can be effective, but are language- and model-dependent. These findings call for language-aware and cross-lingual safety benchmarks for LLMs.",
+  "arxiv_url": "http://arxiv.org/abs/2511.00689v2",
+  "arxiv_id": "2511.00689v2",
+  "published": "2025-11-01T20:12:19Z",
+  "updated": "2025-11-04T15:19:44Z",
+  "authors": [
+    "Berk Atil",
+    "Rebecca J. Passonneau",
+    "Fred Morstatter"
+  ],
+  "categories": [
+    "cs.CL"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2511.00689v2"
+}

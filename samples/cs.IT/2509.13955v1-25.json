@@ -1,0 +1,23 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 25,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Asymptotic Analysis of Nonlinear One-Bit Precoding in Massive MIMO Systems via Approximate Message Passing",
+  "abstract": "Massive multiple-input multiple-output (MIMO) systems employing one-bit digital-to-analog converters offer a hardware-efficient solution for wireless communications. However, the one-bit constraint poses significant challenges for precoding design, as it transforms the problem into a discrete and nonconvex optimization task. In this paper, we investigate a widely adopted ``convex-relaxation-then-quantization\" approach for nonlinear symbol-level one-bit precoding. Specifically, we first solve a convex relaxation of the discrete minimum mean square error precoding problem, and then quantize the solution to satisfy the one-bit constraint. To analyze the high-dimensional asymptotic performance of this scheme, we develop a novel analytical framework based on approximate message passing (AMP). This framework enables us to derive a closed-form expression for the symbol error probability (SEP) at the receiver side in the large-system limit, which provides a quantitative characterization of how model and system parameters affect the SEP performance. Our empirical results suggest that the $\\ell_\\infty^2$ regularizer, when paired with an optimally chosen regularization parameter, achieves optimal SEP performance within a broad class of convex regularization functions. As a first step towards a theoretical justification, we prove the optimality of the $\\ell_\\infty^2$ regularizer within the mixed $\\ell_\\infty^2$-$\\ell_2^2$ regularization functions.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13955v1",
+  "arxiv_id": "2509.13955v1",
+  "published": "2025-09-17T13:25:45Z",
+  "updated": "2025-09-17T13:25:45Z",
+  "authors": [
+    "Zheyu Wu",
+    "Junjie Ma",
+    "Ya-Feng Liu",
+    "Bruno Clerckx"
+  ],
+  "categories": [
+    "cs.IT",
+    "eess.SP"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13955v1"
+}

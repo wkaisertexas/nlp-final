@@ -1,0 +1,22 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 35,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Differentially Private Synthetic Data Generation Using Context-Aware GANs",
+  "abstract": "The widespread use of big data across sectors has raised major privacy concerns, especially when sensitive information is shared or analyzed. Regulations such as GDPR and HIPAA impose strict controls on data handling, making it difficult to balance the need for insights with privacy requirements. Synthetic data offers a promising solution by creating artificial datasets that reflect real patterns without exposing sensitive information. However, traditional synthetic data methods often fail to capture complex, implicit rules that link different elements of the data and are essential in domains like healthcare. They may reproduce explicit patterns but overlook domain-specific constraints that are not directly stated yet crucial for realism and utility. For example, prescription guidelines that restrict certain medications for specific conditions or prevent harmful drug interactions may not appear explicitly in the original data. Synthetic data generated without these implicit rules can lead to medically inappropriate or unrealistic profiles. To address this gap, we propose ContextGAN, a Context-Aware Differentially Private Generative Adversarial Network that integrates domain-specific rules through a constraint matrix encoding both explicit and implicit knowledge. The constraint-aware discriminator evaluates synthetic data against these rules to ensure adherence to domain constraints, while differential privacy protects sensitive details from the original data. We validate ContextGAN across healthcare, security, and finance, showing that it produces high-quality synthetic data that respects domain rules and preserves privacy. Our results demonstrate that ContextGAN improves realism and utility by enforcing domain constraints, making it suitable for applications that require compliance with both explicit patterns and implicit rules under strict privacy guarantees.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08869v1",
+  "arxiv_id": "2512.08869v1",
+  "published": "2025-12-09T18:02:34Z",
+  "updated": "2025-12-09T18:02:34Z",
+  "authors": [
+    "Anantaa Kotal",
+    "Anupam Joshi"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08869v1"
+}

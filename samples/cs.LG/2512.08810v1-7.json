@@ -1,0 +1,23 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 7,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Multicalibration for LLM-based Code Generation",
+  "abstract": "As AI-based code generation becomes widespread, researchers are investigating the calibration of code LLMs - ensuring their confidence scores faithfully represent the true likelihood of code correctness. To do so, we investigate multicalibration, which can capture additional factors about a coding problem, such as complexity, code length, or programming language used. We study four multicalibration approaches on three function synthesis benchmarks, using latest-generation code LLMs (Qwen3 Coder, GPT-OSS, DeepSeek-R1-Distill). Our results demonstrate that multicalibration can yield distinct improvements over both uncalibrated token likelihoods (+1.03 in skill score) and baseline calibrations (+0.37 in skill score). We study the influence of the aforementioned factors in ablations, and make our dataset (consisting of code generations, likelihoods, and correctness labels) available for future research on code LLM calibration.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08810v1",
+  "arxiv_id": "2512.08810v1",
+  "published": "2025-12-09T17:04:01Z",
+  "updated": "2025-12-09T17:04:01Z",
+  "authors": [
+    "Viola Campos",
+    "Robin Kuschnereit",
+    "Adrian Ulges"
+  ],
+  "categories": [
+    "cs.SE",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08810v1"
+}

@@ -1,0 +1,24 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 32,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "DeepMartingale: Duality of the Optimal Stopping Problem with Expressivity",
+  "abstract": "Using a martingale representation, we introduce a novel deep-learning approach, which we call DeepMartingale, to study the duality of discrete-monitoring optimal stopping problems in continuous time. This approach provides a tight upper bound for the primal value function, even in high-dimensional settings. We prove that the upper bound derived from DeepMartingale converges under very mild assumptions. Even more importantly, we establish the expressivity of DeepMartingale: it approximates the true value function within any prescribed accuracy $\\varepsilon$ under our architectural design of neural networks whose size is bounded by $\\tilde{c}\\,D^{\\tilde{q}}\\varepsilon^{-\\tilde{r}}$, where the constants $\\tilde{c}, \\tilde{q}, \\tilde{r}$ are independent of the dimension $D$ and the accuracy $\\varepsilon$. This guarantees that DeepMartingale does not suffer from the curse of dimensionality. Numerical experiments demonstrate the practical effectiveness of DeepMartingale, confirming its convergence, expressivity, and stability.",
+  "arxiv_url": "http://arxiv.org/abs/2510.13868v1",
+  "arxiv_id": "2510.13868v1",
+  "published": "2025-10-13T11:00:03Z",
+  "updated": "2025-10-13T11:00:03Z",
+  "authors": [
+    "Junyan Ye",
+    "Hoi Ying Wong"
+  ],
+  "categories": [
+    "math.OC",
+    "cs.LG",
+    "math.NA",
+    "math.PR",
+    "stat.ML"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.13868v1"
+}

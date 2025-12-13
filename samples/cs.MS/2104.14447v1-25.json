@@ -1,0 +1,26 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 25,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Parallel implementation of a compatible high-order meshless method for the Stokes' equations",
+  "abstract": "A parallel implementation of a compatible discretization scheme for steady-state Stokes problems is presented in this work. The scheme uses generalized moving least squares to generate differential operators and apply boundary conditions. This meshless scheme allows a high-order convergence for both the velocity and pressure, while also incorporates finite-difference-like sparse discretization. Additionally, the method is inherently scalable: the stencil generation process requires local inversion of matrices amenable to GPU acceleration, and the divergence-free treatment of velocity replaces the traditional saddle point structure of the global system with elliptic diagonal blocks amenable to algebraic multigrid. The implementation in this work uses a variety of Trilinos packages to exploit this local and global parallelism, and benchmarks demonstrating high-order convergence and weak scalability are provided.",
+  "arxiv_url": "http://arxiv.org/abs/2104.14447v1",
+  "arxiv_id": "2104.14447v1",
+  "published": "2021-04-29T16:06:13Z",
+  "updated": "2021-04-29T16:06:13Z",
+  "authors": [
+    "Quang-Thinh Ha",
+    "Paul A. Kuberry",
+    "Nathaniel A. Trask",
+    "Emily M. Ryan"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.DC",
+    "cs.MS",
+    "cs.PF",
+    "math.AP"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2104.14447v1"
+}

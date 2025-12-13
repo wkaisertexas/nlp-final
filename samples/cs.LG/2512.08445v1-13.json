@@ -1,0 +1,22 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 13,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Uncertainty-Aware Subset Selection for Robust Visual Explainability under Distribution Shifts",
+  "abstract": "Subset selection-based methods are widely used to explain deep vision models: they attribute predictions by highlighting the most influential image regions and support object-level explanations. While these methods perform well in in-distribution (ID) settings, their behavior under out-of-distribution (OOD) conditions remains poorly understood. Through extensive experiments across multiple ID-OOD sets, we find that reliability of the existing subset based methods degrades markedly, yielding redundant, unstable, and uncertainty-sensitive explanations. To address these shortcomings, we introduce a framework that combines submodular subset selection with layer-wise, gradient-based uncertainty estimation to improve robustness and fidelity without requiring additional training or auxiliary models. Our approach estimates uncertainty via adaptive weight perturbations and uses these estimates to guide submodular optimization, ensuring diverse and informative subset selection. Empirical evaluations show that, beyond mitigating the weaknesses of existing methods under OOD scenarios, our framework also yields improvements in ID settings. These findings highlight limitations of current subset-based approaches and demonstrate how uncertainty-driven optimization can enhance attribution and object-level interpretability, paving the way for more transparent and trustworthy AI in real-world vision applications.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08445v1",
+  "arxiv_id": "2512.08445v1",
+  "published": "2025-12-09T10:19:07Z",
+  "updated": "2025-12-09T10:19:07Z",
+  "authors": [
+    "Madhav Gupta",
+    "Vishak Prasad C",
+    "Ganesh Ramakrishnan"
+  ],
+  "categories": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08445v1"
+}

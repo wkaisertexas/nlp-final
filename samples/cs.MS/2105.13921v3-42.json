@@ -1,0 +1,21 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 42,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "tensorflow-riemopt: A Library for Optimization on Riemannian Manifolds",
+  "abstract": "This paper presents tensorflow-riemopt, a Python library for geometric machine learning in TensorFlow. The library provides efficient implementations of neural network layers with manifold-constrained parameters, geometric operations on Riemannian manifolds, and stochastic optimization algorithms for non-Euclidean spaces. Designed for integration with TensorFlow Extended, it supports both research prototyping and production deployment of machine learning pipelines. The code and documentation are distributed under the MIT license and available at https://github.com/master/tensorflow-riemopt",
+  "arxiv_url": "http://arxiv.org/abs/2105.13921v3",
+  "arxiv_id": "2105.13921v3",
+  "published": "2021-05-27T10:42:09Z",
+  "updated": "2025-11-22T15:20:14Z",
+  "authors": [
+    "Oleg Smirnov"
+  ],
+  "categories": [
+    "cs.MS",
+    "cs.CG",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.13921v3"
+}

@@ -1,0 +1,27 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 36,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "Linear solvers for power grid optimization problems: a review of GPU-accelerated linear solvers",
+  "abstract": "The linear equations that arise in interior methods for constrained optimization are sparse symmetric indefinite and become extremely ill-conditioned as the interior method converges. These linear systems present a challenge for existing solver frameworks based on sparse LU or LDL^T decompositions. We benchmark five well known direct linear solver packages using matrices extracted from power grid optimization problems. The achieved solution accuracy varies greatly among the packages. None of the tested packages delivers significant GPU acceleration for our test cases.",
+  "arxiv_url": "http://arxiv.org/abs/2106.13909v2",
+  "arxiv_id": "2106.13909v2",
+  "published": "2021-06-25T23:12:06Z",
+  "updated": "2021-08-13T21:32:58Z",
+  "authors": [
+    "Kasia Swirydowicz",
+    "Eric Darve",
+    "Wesley Jones",
+    "Jonathan Maack",
+    "Shaked Regev",
+    "Michael A. Saunders",
+    "Stephen J. Thomas",
+    "Slaven Peles"
+  ],
+  "categories": [
+    "math.NA",
+    "cs.MS"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2106.13909v2"
+}

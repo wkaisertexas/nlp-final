@@ -1,0 +1,20 @@
+{
+  "category": "cs.LG",
+  "category_name": "machine_learning",
+  "sample_num": 26,
+  "fetched_at_utc": "2025-12-13T16:49:11.647167+00:00",
+  "title": "Reinforcement Learning From State and Temporal Differences",
+  "abstract": "TD($λ$) with function approximation has proved empirically successful for some complex reinforcement learning problems. For linear approximation, TD($λ$) has been shown to minimise the squared error between the approximate value of each state and the true value. However, as far as policy is concerned, it is error in the relative ordering of states that is critical, rather than error in the state values. We illustrate this point, both in simple two-state and three-state systems in which TD($λ$)--starting from an optimal policy--converges to a sub-optimal policy, and also in backgammon. We then present a modified form of TD($λ$), called STD($λ$), in which function approximators are trained with respect to relative state values on binary decision problems. A theoretical analysis, including a proof of monotonic policy improvement for STD($λ$) in the context of the two-state system, is presented, along with a comparison with Bertsekas' differential training method [1]. This is followed by successful demonstrations of STD($λ$) on the two-state system and a variation on the well known acrobot problem.",
+  "arxiv_url": "http://arxiv.org/abs/2512.08855v1",
+  "arxiv_id": "2512.08855v1",
+  "published": "2025-12-09T17:48:28Z",
+  "updated": "2025-12-09T17:48:28Z",
+  "authors": [
+    "Lex Weaver",
+    "Jonathan Baxter"
+  ],
+  "categories": [
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2512.08855v1"
+}

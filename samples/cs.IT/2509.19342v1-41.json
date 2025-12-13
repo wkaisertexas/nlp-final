@@ -1,0 +1,26 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 41,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "A Measurement Report Data-Driven Framework for Localized Statistical Channel Modeling",
+  "abstract": "Localized statistical channel modeling (LSCM) is crucial for effective performance evaluation in digital twin-assisted network optimization. Solely relying on the multi-beam reference signal receiving power (RSRP), LSCM aims to model the localized statistical propagation environment by estimating the channel angular power spectrum (APS). However, existing methods rely heavily on drive test data with high collection costs and limited spatial coverage. In this paper, we propose a measurement report (MR) data-driven framework for LSCM, exploiting the low-cost and extensive collection of MR data. The framework comprises two novel modules. The MR localization module addresses the issue of missing locations in MR data by introducing a semi-supervised method based on hypergraph neural networks, which exploits multi-modal information via distance-aware hypergraph modeling and hypergraph convolution for location extraction. To enhance the computational efficiency and solution robustness, LSCM operates at the grid level. Compared to independently constructing geographically uniform grids and estimating channel APS, the joint grid construction and channel APS estimation module enhances robustness in complex environments with spatially non-uniform data by exploiting their correlation. This module alternately optimizes grid partitioning and APS estimation using clustering and improved sparse recovery for the ill-conditioned measurement matrix and incomplete observations. Through comprehensive experiments on a real-world MR dataset, we demonstrate the superior performance and robustness of our framework in localization and channel modeling.",
+  "arxiv_url": "http://arxiv.org/abs/2509.19342v1",
+  "arxiv_id": "2509.19342v1",
+  "published": "2025-09-16T10:59:22Z",
+  "updated": "2025-09-16T10:59:22Z",
+  "authors": [
+    "Xinyu Qin",
+    "Ye Xue",
+    "Qi Yan",
+    "Shutao Zhang",
+    "Bingsheng Peng",
+    "Tsung-Hui Chang"
+  ],
+  "categories": [
+    "eess.SP",
+    "cs.IT",
+    "cs.LG"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.19342v1"
+}

@@ -1,0 +1,21 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 28,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Encoder Decoder Generative Adversarial Network Model for Stock Market Prediction",
+  "abstract": "Forecasting stock prices remains challenging due to the volatile and non-linear nature of financial markets. Despite the promise of deep learning, issues such as mode collapse, unstable training, and difficulty in capturing temporal and feature level correlations have limited the applications of GANs in this domain. We propose a GRU-based Encoder-Decoder GAN (EDGAN) model that strikes a balance between expressive power and simplicity. The model introduces key innovations such as a temporal decoder with residual connections for precise reconstruction, conditioning on static and dynamic covariates for contextual learning, and a windowing mechanism to capture temporal dynamics. Here, the generator uses a dense encoder-decoder framework with residual GRU blocks. Extensive experiments on diverse stock datasets demonstrate that EDGAN achieves superior forecasting accuracy and training stability, even in volatile markets. It consistently outperforms traditional GAN variants in forecasting accuracy and convergence stability under market conditions.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10617v1",
+  "arxiv_id": "2510.10617v1",
+  "published": "2025-10-12T13:57:36Z",
+  "updated": "2025-10-12T13:57:36Z",
+  "authors": [
+    "Bahadur Yadav",
+    "Sanjay Kumar Mohanty"
+  ],
+  "categories": [
+    "cs.LG",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10617v1"
+}

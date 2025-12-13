@@ -1,0 +1,22 @@
+{
+  "category": "math.OC",
+  "category_name": "optimization",
+  "sample_num": 42,
+  "fetched_at_utc": "2025-12-13T16:49:09.716312+00:00",
+  "title": "Storage Participation in Electricity Markets: Arbitrage and Ancillary Services",
+  "abstract": "Electricity storage is used for intertemporal price arbitrage and for ancillary services that balance unforeseen supply and demand fluctuations via frequency regulation. We present an optimization model that computes bids for both arbitrage and frequency regulation and ensures that storage operators can honor their market commitments at all times for all fluctuation signals in an uncertainty set inspired by market rules. This requirement, initially expressed by an infinite number of nonconvex functional constraints, is shown to be equivalent to a finite number of deterministic constraints. The resulting formulation is a mixed-integer bilinear program that admits mixed-integer linear relaxations and restrictions. Empirical tests on European electricity markets show a negligible optimality gap between the relaxation and the restriction. The model can account for intraday trading and, with a solution time of under 5 seconds, may serve as a building block for more complex trading strategies. Such strategies become necessary as battery capacity exceeds the demand for ancillary services. In a backtest from 1 July 2020 through 30 June 2024 joint market participation more than doubles profits and almost halves energy storage output compared to arbitrage alone.",
+  "arxiv_url": "http://arxiv.org/abs/2510.10856v1",
+  "arxiv_id": "2510.10856v1",
+  "published": "2025-10-12T23:36:32Z",
+  "updated": "2025-10-12T23:36:32Z",
+  "authors": [
+    "Dirk Lauinger",
+    "Luc Coté",
+    "Andy Sun"
+  ],
+  "categories": [
+    "math.OC",
+    "eess.SY"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2510.10856v1"
+}

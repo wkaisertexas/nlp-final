@@ -1,0 +1,22 @@
+{
+  "category": "cs.MS",
+  "category_name": "mathematical_software",
+  "sample_num": 7,
+  "fetched_at_utc": "2025-12-13T16:49:12.486759+00:00",
+  "title": "FRaGenLP: A Generator of Random Linear Programming Problems for Cluster Computing Systems",
+  "abstract": "The article presents and evaluates a scalable FRaGenLP algorithm for generating random linear programming problems of large dimension $n$ on cluster computing systems. To ensure the consistency of the problem and the boundedness of the feasible region, the constraint system includes $2n+1$ standard inequalities, called support inequalities. New random inequalities are generated and added to the system in a manner that ensures the consistency of the constraints. Furthermore, the algorithm uses two likeness metrics to prevent the addition of a new random inequality that is similar to one already present in the constraint system. The algorithm also rejects random inequalities that cannot affect the solution of the linear programming problem bounded by the support inequalities. The parallel implementation of the FRaGenLP algorithm is performed in C++ through the parallel BSF-skeleton, which encapsulates all aspects related to the MPI-based parallelization of the program. We provide the results of large-scale computational experiments on a cluster computing system to study the scalability of the FRaGenLP algorithm.",
+  "arxiv_url": "http://arxiv.org/abs/2105.10384v1",
+  "arxiv_id": "2105.10384v1",
+  "published": "2021-05-18T14:55:24Z",
+  "updated": "2021-05-18T14:55:24Z",
+  "authors": [
+    "Leonid B. Sokolinsky",
+    "Irina M. Sokolinskaya"
+  ],
+  "categories": [
+    "cs.DC",
+    "cs.MS",
+    "math.OC"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2105.10384v1"
+}

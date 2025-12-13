@@ -1,0 +1,24 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 2,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Learning to Equalize: Data-Driven Frequency-Domain Signal Recovery in Molecular Communications",
+  "abstract": "In molecular communications (MC), inter-symbol interference (ISI) and noise are key factors that degrade communication reliability. Although time-domain equalization can effectively mitigate these effects, it often entails high computational complexity concerning the channel memory. In contrast, frequency-domain equalization (FDE) offers greater computational efficiency but typically requires prior knowledge of the channel model. To address this limitation, this letter proposes FDE techniques based on long short-term memory (LSTM) neural networks, enabling temporal correlation modeling in MC channels to improve ISI and noise suppression. To eliminate the reliance on prior channel information in conventional FDE methods, a supervised training strategy is employed for channel-adaptive equalization. Simulation results demonstrate that the proposed LSTM-FDE significantly reduces the bit error rate compared to traditional FDE and feedforward neural network-based equalizers. This performance gain is attributed to the LSTM's temporal modeling capabilities, which enhance noise suppression and accelerate model convergence, while maintaining comparable computational efficiency.",
+  "arxiv_url": "http://arxiv.org/abs/2509.11327v3",
+  "arxiv_id": "2509.11327v3",
+  "published": "2025-09-14T16:11:02Z",
+  "updated": "2025-11-22T03:55:49Z",
+  "authors": [
+    "Cheng Xiang",
+    "Yu Huang",
+    "Miaowen Wen",
+    "Weiqiang Tan",
+    "Chan-Byoung Chae"
+  ],
+  "categories": [
+    "q-bio.SC",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.11327v3"
+}

@@ -1,0 +1,23 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 30,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Reconfigurable Intelligent Surface-Assisted Multiuser Tracking and Signal Detection in ISAC",
+  "abstract": "This paper investigates the multiuser tracking and signal detection problem in integrated sensing and communication (ISAC) systems with the assistance of reconfigurable intelligent surfaces (RISs). Due to the diverse and high user mobility, the tracking and signal detection performance can be significantly deteriorated without choreographed user state (position and velocity) updating principle. To tackle this challenge, we manage to establish a comprehensive probabilistic signal model to characterize the interdependencies among user states, transmit signals, and received signals during the tracking procedure. Based on the Bayesian problem formulation, we further propose a novel hybrid variational message passing algorithm for the online estimation of user states, which can iteratively update the posterior probabilities of user states during each tracking frame with computational efficiency. Numerical results are provided to demonstrate that the proposed algorithm can significantly improve both of the tracking and signal detection performance over the representative Bayesian estimation counterparts.",
+  "arxiv_url": "http://arxiv.org/abs/2509.13940v1",
+  "arxiv_id": "2509.13940v1",
+  "published": "2025-09-17T13:07:29Z",
+  "updated": "2025-09-17T13:07:29Z",
+  "authors": [
+    "Weifeng Zhu",
+    "Junyuan Gao",
+    "Shuowen Zhang",
+    "Liang Liu"
+  ],
+  "categories": [
+    "eess.SP",
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.13940v1"
+}

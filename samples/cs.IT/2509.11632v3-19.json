@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 19,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Active Sequential Hypothesis Testing with Non-Homogeneous Costs",
+  "abstract": "We study the Non-Homogeneous Sequential Hypothesis Testing (NHSHT), where a single active Decision-Maker (DM) selects actions with heterogeneous positive costs to identify the true hypothesis under an average error constraint \\(δ\\), while minimizing expected total cost paid. Under standard arguments, we show that the objective decomposes into the product of the mean number of samples and the mean per-action cost induced by the policy. This leads to a key design principle: one should optimize the ratio of expectations (expected information gain per expected cost) rather than the expectation of per-step information-per-cost (\"bit-per-buck\"), which can be suboptimal. We adapt the Chernoff scheme to NHSHT, preserving its classical \\(\\log 1/δ\\) scaling. In simulations, the adapted scheme reduces mean cost by up to 50\\% relative to the classic Chernoff policy and by up to 90\\% relative to the naive bit-per-buck heuristic.",
+  "arxiv_url": "http://arxiv.org/abs/2509.11632v3",
+  "arxiv_id": "2509.11632v3",
+  "published": "2025-09-15T06:55:04Z",
+  "updated": "2025-09-30T07:42:19Z",
+  "authors": [
+    "George Vershinin",
+    "Asaf Cohen",
+    "Omer Gurewitz"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.11632v3"
+}

@@ -1,0 +1,21 @@
+{
+  "category": "cs.IT",
+  "category_name": "information_theory",
+  "sample_num": 47,
+  "fetched_at_utc": "2025-12-13T16:49:13.375396+00:00",
+  "title": "Secure Semantic Communication over Wiretap Channels: Rate-Distortion-Equivocation Tradeoff",
+  "abstract": "This paper investigates an information-theoretic model of secure semantic-aware communication. For this purpose, we consider the lossy joint source-channel coding (JSCC) of a memoryless semantic source transmitted over a memoryless wiretap channel. The source consists of two correlated parts that represent semantic and observed aspects of the information. Our model assumes separate fidelity and secrecy constraints on each source component and, in addition, encompasses two cases for the source output, in order to evaluate the performance gains if the encoder has an extended access to the source. Specifically, in Case 1, the encoder has direct access only to the samples from a single (observed) source component, while in Case 2 it has additional direct access to the samples of the underlaying semantic information. We derive single-letter converse and achievability bounds on the rate-distortion-equivocation region. The converse bound explicitly contains rate-distortion functions, making it easy to evaluate, especially for some common distributions. The proposed achievability coding scheme involves novel stochastic superposition coding with two private parts to enable analysis of the equivocation for each source component, separately. Our results generalise some of the previously established source and source-channel coding problems. The general results are further specialised to Gaussian and Bernoulli sources transmitted over Gaussian and binary wiretap channels, respectively. The numerical evaluations illustrate the derived bounds for these distributions.",
+  "arxiv_url": "http://arxiv.org/abs/2509.12142v1",
+  "arxiv_id": "2509.12142v1",
+  "published": "2025-09-15T17:07:29Z",
+  "updated": "2025-09-15T17:07:29Z",
+  "authors": [
+    "Denis Kozlov",
+    "Mahtab Mirmohseni",
+    "Rahim Tafazolli"
+  ],
+  "categories": [
+    "cs.IT"
+  ],
+  "pdf_url": "https://arxiv.org/pdf/2509.12142v1"
+}
