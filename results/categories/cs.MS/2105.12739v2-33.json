@@ -3,7 +3,7 @@
   "category": "cs.MS",
   "models": {
     "microsoft/phi-2": {
-      "base_entropy": 2.982421875,
+      "base_entropy": 2.98046875,
       "description_entropy": 2.88671875,
       "description_used": "Mathematical Software"
     },

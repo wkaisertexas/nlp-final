@@ -3,7 +3,7 @@
   "category": "cs.CL",
   "models": {
     "microsoft/phi-2": {
-      "base_entropy": 2.697265625,
+      "base_entropy": 2.69921875,
       "description_entropy": 2.73828125,
       "description_used": "Computation and Language"
     },

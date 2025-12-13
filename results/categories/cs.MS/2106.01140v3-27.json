@@ -3,8 +3,8 @@
   "category": "cs.MS",
   "models": {
     "microsoft/phi-2": {
-      "base_entropy": 2.822265625,
-      "description_entropy": 2.830078125,
+      "base_entropy": 2.81640625,
+      "description_entropy": 2.83203125,
       "description_used": "Mathematical Software"
     },
     "Qwen/Qwen3-4B": {

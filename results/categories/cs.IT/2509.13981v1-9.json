@@ -3,8 +3,8 @@
   "category": "cs.IT",
   "models": {
     "microsoft/phi-2": {
-      "base_entropy": 3.51953125,
-      "description_entropy": 3.498046875,
+      "base_entropy": 3.525390625,
+      "description_entropy": 3.4921875,
       "description_used": "Information Theory"
     },
     "Qwen/Qwen3-4B": {

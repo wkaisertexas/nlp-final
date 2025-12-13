@@ -4,7 +4,7 @@
   "models": {
     "microsoft/phi-2": {
       "base_entropy": 2.80078125,
-      "description_entropy": 2.787109375,
+      "description_entropy": 2.7890625,
       "description_used": "Mathematical Software"
     },
     "Qwen/Qwen3-4B": {

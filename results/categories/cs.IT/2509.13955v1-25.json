@@ -3,7 +3,7 @@
   "category": "cs.IT",
   "models": {
     "microsoft/phi-2": {
-      "base_entropy": 2.154296875,
+      "base_entropy": 2.16015625,
       "description_entropy": 2.130859375,
       "description_used": "Information Theory"
     },
